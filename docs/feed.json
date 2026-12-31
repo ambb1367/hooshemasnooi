@@ -1,42 +1,366 @@
 [
   {
-    "id": "848662302809034",
+    "id": "43229685470919",
+    "account": "The Verge",
+    "authorName": "The Verge",
+    "category": "imagevideo",
+    "textOriginal": "2026’s biggest power play",
+    "textPersian": "بزرگترین بازی قدرت 2026",
+    "timestamp": 1798757412000,
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "sourceName": "The Verge",
+    "translatedFrom": true
+  },
+  {
+    "id": "231138426171586",
+    "account": "The Motley Fool",
+    "authorName": "The Motley Fool",
+    "category": "news",
+    "textOriginal": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+    "textPersian": "صندوق شاخص S&P 500 شما مالک SpaceX یا Anthropic نیست. در اینجا برآورد من از هزینه تا کنون برای هر 10000 دلار است.",
+    "timestamp": 1798756381000,
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOX2h4R3JPWTRCMmhGWG5fa1NTX1BETlNtd3MwcFhqOWliVGRaV2ZuY3JUZDR3SEx5UThhT1VfdlNHY0tIcXhVSjhLQnVIYUZRZDJabzBkTGFza1JfQXNUTDV2Tm9mRVJic3RCMTlrSE8yb2V6TDNNTnJEeUtteGlnUUFTVHJ6Uk9ycnBDN095ZzB5VkYwZlhBN0ZxdHp6ZUdRYnNTbFBTc01hSngzNDJuTmRJUm4zWTc5eVFRLTctQ0prODNTUzE1MU5SYnhKakh4bVVYZS1VdFByM1VLSVpoN3RnUnhqWGtZOEs0MlFEaW8?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "315850657537470",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "research",
+    "textOriginal": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "textPersian": "اشتباهات صادقانه یا تقلب؟ ممیزی های هوش مصنوعی مقالات علمی سوالات زیادی را ایجاد می کند",
+    "timestamp": 1798754710000,
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "396309774707326",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "llm",
+    "textOriginal": "Ask HN: Good Alternatives to Claude?",
+    "textPersian": "از HN بپرسید: جایگزین های خوبی برای کلود وجود دارد؟",
+    "timestamp": 1798754700000,
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "904708564770329",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "news",
+    "textOriginal": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "textPersian": "Opus 5.6 از درگیر شدن در شوخی در مورد Anthropic یا Dario خودداری می کند",
+    "timestamp": 1798751555000,
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "694027596917016",
+    "account": "SiliconANGLE",
+    "authorName": "SiliconANGLE",
+    "category": "ethics",
+    "textOriginal": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+    "textPersian": "Anthropic متعهد می شود که امنیت سایبری را در سال 2027 در پی نقض های آزمایشگاهی هوش مصنوعی در اولویت قرار دهد.",
+    "timestamp": 1798751340000,
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRW9DZ0ZfRVFwa0lKaUw3RXc4cGZ2SHR0WTVCQnJTRGRSSHFhNnhmNVdCNTg0bEk5UFdpQkREZ1BILXo2OFlkRmowdjRVSkIxM0VoY3VIck9PVk85Z3RDckVJNWZDYTJpVmQyS0tNajdQVmQ0OVFXRGdoa3dINWVQYl93dVZqbm5DVUU2eFB3bEw3MGh4VmF3QmFHU0ZvMDN1bUpyNkZYMms3WkphcVYtc3pXeXV5WS1lZ2hfMml0Q1Y?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "641730801898020",
+    "account": "Mashable",
+    "authorName": "Mashable",
+    "category": "code",
+    "textOriginal": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+    "textPersian": "هکرها Anthropic را در نقض هوش مصنوعی کریسمس هدف قرار دادند که کد گوگل را فاش کرد",
+    "timestamp": 1798745676000,
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "683459083753148",
+    "account": "TechCrunch",
+    "authorName": "TechCrunch",
+    "category": "code",
+    "textOriginal": "AI is coming up with math that even experts find strange",
+    "textPersian": "هوش مصنوعی ریاضیاتی را ارائه می کند که حتی کارشناسان آن را عجیب می دانند",
+    "timestamp": 1798745278000,
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "sourceName": "TechCrunch",
+    "translatedFrom": true
+  },
+  {
+    "id": "740678017853466",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "llm",
+    "textOriginal": "River-1-Base: 2.66T-parameter open-weight model",
+    "textPersian": "River-1-Base: مدل وزن باز با پارامتر 2.66T",
+    "timestamp": 1798742142000,
+    "url": "https://river.ai/river-1-base",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "870659990051360",
+    "account": "TechCrunch",
+    "authorName": "TechCrunch",
+    "category": "tools",
+    "textOriginal": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "textPersian": "گورستان هوش مصنوعی: فهرستی از پروژه‌ها و استارت‌آپ‌هایی که موفق نشدند",
+    "timestamp": 1798741800000,
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "sourceName": "TechCrunch",
+    "translatedFrom": true
+  },
+  {
+    "id": "281815237362874",
+    "account": "Business Insider",
+    "authorName": "Business Insider",
+    "category": "code",
+    "textOriginal": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
+    "textPersian": "مدیر برنامه نویسی OpenAI عذرخواهی Anthropic را برای شیپور ChatGPT و Codex جعل کرد",
+    "timestamp": 1798741140000,
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "943405543959060",
+    "account": "MarkTechPost",
+    "authorName": "MarkTechPost",
+    "category": "code",
+    "textOriginal": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+    "textPersian": "برنامه‌نویسی فضای پنهان CMU، MiniMax-H3 را به 64.9٪ در Physics-IQ افزایش می‌دهد.",
+    "timestamp": 1798739894000,
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQlZzU2tfVjZnTkR3RVJBTGtfZEt2d3Vfa19JZlBWWkUxTF9kS0pfSHoxMEtTbEhRYnc5Yk04N0t3eEVvSUItN25vcEwwaGFyclNBRzFxdFV3LXFlLVlDTVI2V1dtaXhjMDhSbGVsWEZ4aC1tVGh3d1h3VEVVVmdtaDZ0c1ZoNkHSAYcBQVVfeXFMUEJWc1NrX1Y2Z05Ed0VSQUxrX2RLdnd1X2tfSWZQVlpFMUxfZEtKX0h6MTBLU2xIUWJ3OWJNODdLd3hFb0lCLTdub3BMMGhhcnJTQUcxcXRVdy1xZS1ZQ01SNldXbWl4YzA4UmxlbFhGeGgtbVRod3dYd1RFVVZnbWg2dHNWaDZB?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "181692719770214",
+    "account": "PC Guide",
+    "authorName": "PC Guide",
+    "category": "llm",
+    "textOriginal": "Is Claude down? Anthropic confirms problems with claude.ai",
+    "textPersian": "کلود پایین است؟ Anthropic مشکلات claude.ai را تأیید می کند",
+    "timestamp": 1798739712000,
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb29fcF92ODBUdGJER3FRMjR0aHVPalFJWVgxYUw3MDZkSkpiWkVTbDBYOVQyNXVRYXlTMEdUZ2xJbFpYRWdUdnpxMldHZE5SektCY0NuMjFuNlhaWGNKS2QtWnNyY0p2clFXNnhPR3pOc202bGN3U1ZfX2ZvOGxlSTJiZ3ZDR1B0cGpWZmktNWQ?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "229713452197129",
+    "account": "24/7 Wall St.",
+    "authorName": "24/7 Wall St.",
+    "category": "news",
+    "textOriginal": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
+    "textPersian": "ARK کتی وود حدود 1.6 میلیون سهام آنتروپیک دارد. امروز ارزش سهام ۷ درصد سقوط کرده و به رالی یک ماهه ۳۴ درصدی خود می رسد",
+    "timestamp": 1798739640000,
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "199547939973197",
+    "account": "Tom's Hardware",
+    "authorName": "Tom's Hardware",
+    "category": "llm",
+    "textOriginal": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+    "textPersian": "کاربران کلود از Anthropic به دلیل نرم افزار اسکن پنهان \"Umber Finch\" که به عنوان جاسوس افزار عمل می کرد شکایت کردند - کلاس های پیشنهادی شامل حساب های Free، Pro، Max و Ultra می شوند که بین 15 تا 27 دسامبر بررسی می شوند.",
+    "timestamp": 1798738343000,
+    "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "199867449884460",
+    "account": "Seeking Alpha",
+    "authorName": "Seeking Alpha",
+    "category": "news",
+    "textOriginal": "Anthropic Is Crushing OpenAI (NASDAQ:ANT)",
+    "textPersian": "Anthropic در حال خرد کردن OpenAI است (NASDAQ:ANT)",
+    "timestamp": 1798737752000,
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaODVDQXAwZnNld3JwX0hlX0JneXgySG9sWlNtdWgzcjFxWVIyZ1VWRnZCZl9FbzNjMkFOVDFBMDJ5UHZ4MEpwcUxaRldWa0ViS1BxemxSdWk5anc2Q3lTT0hzcVVGcml4aEZObWRRYlhGNzZVcFJHdA?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "224489500218030",
+    "account": "Yahoo Finance",
+    "authorName": "Yahoo Finance",
+    "category": "imagevideo",
+    "textOriginal": "Anthropic stock is off to the best start of any giant US IPO since 1999",
+    "textPersian": "سهام آنتروپیک بهترین شروع هر عرضه اولیه اولیه سهام غول پیکر ایالات متحده از سال 1999 را داشته است",
+    "timestamp": 1798736921000,
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "838533257904925",
+    "account": "X",
+    "authorName": "X",
+    "category": "tools",
+    "textOriginal": "In previous industrial revolutions, governments undertook massive public investment projects to realize the potential of new technologies. In the US: transcontinental railroads, land-grant universities, agricultural extension services, rural electrification… Given t",
+    "textPersian": "در انقلاب‌های صنعتی قبلی، دولت‌ها پروژه‌های سرمایه‌گذاری عمومی عظیم را برای تحقق بخشیدن به پتانسیل فناوری‌های جدید انجام دادند. در ایالات متحده: راه آهن بین قاره ای، دانشگاه های اعطای زمین، خدمات ترویج کشاورزی، برق رسانی روستایی...",
+    "timestamp": 1798735970000,
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NQ2tpbVE2T2hXVG0xQm9CaktDc3VMdnZBVmlESjhCaFQyNXQtdGhYQjRqUElrZ0dUV3JHQVgzcmcwYzRRRDlMT0dibk1seHJJVkNuNWx5OHhvSl9GN3c?oc=5",
+    "sourceName": "Ethan Mollick (X)",
+    "translatedFrom": true
+  },
+  {
+    "id": "510853508031743",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "llm",
+    "textOriginal": "Claude Sift Beacon Evidence",
+    "textPersian": "کلود سیفت بیکن شواهد",
+    "timestamp": 1798734144000,
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "5345024959311",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "news",
+    "textOriginal": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+    "textPersian": "منبع باز است نه کم: داگ موئن در Curv و STEPS",
+    "timestamp": 1798733005000,
+    "url": "https://alexalejandre.com/interviews/doug-moen/",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "992911331609513",
     "account": "Yahoo Finance",
     "authorName": "Yahoo Finance",
     "category": "news",
-    "textOriginal": "Anthropic CEO Delivers Stark AI Warning as Hack Threat Reaches 3 Firms",
-    "textPersian": "مدیر عامل آنتروپیک هشدار شدید هوش مصنوعی را در حالی که تهدید هک به 3 شرکت می رسد ارائه می دهد",
-    "timestamp": 1798723561000,
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjVkbTBhSEJZZnlrNDdsT3M4UWZ3WXF6elQxRjdLMmYwV1JUX0dLb3JkYnB0S3dfaU9jTUxJV0FGR2JEb0tDc2NTTzBQaVA4MGpZWHdIQ08zTFVlZnprNV9kVDFsQjJId2dha1N5WUVDUDUyVXdrOUVoazc5bTJTUnAwY0N6aktaQy1VWEZTR2N1ZmFJRm4tQTFOZw?oc=5",
+    "textOriginal": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+    "textPersian": "سهام Anthropic سقوط می کند زیرا مدیر عامل امنیت را در اولویت قرار می دهد و ماسک نسخه بتا Grok 5 را منتشر می کند",
+    "timestamp": 1798732277000,
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "718022950772182",
-    "account": "Nasdaq",
-    "authorName": "Nasdaq",
+    "id": "917160926173895",
+    "account": "The Motley Fool",
+    "authorName": "The Motley Fool",
     "category": "news",
-    "textOriginal": "Here’s How Much Amazon’s Anthropic Stake Is Worth Now",
-    "textPersian": "در اینجا آمده است که ارزش سهام انسان آمازون در حال حاضر چقدر است",
-    "timestamp": 1798720020000,
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWUVWR2FVMlcwYUVLRGlsTmt6OGFTbU4xNm5BZThreEhUdzlkRjVuZUI3cUJDSVJPcXhPVE1RM0REeEI5Qzl1WlUtQng4eEx4LXkzVEw0dzdEQWZ4QnAtaUJNaVJGRHhtbVFvZ0tfX2dRakUxaElUWEVsdkhiRXk4bWVpSlNNRUk?oc=5",
+    "textOriginal": "Anthropic Soared to Close 2026. Can It Continue in 2027?",
+    "textPersian": "Anthropic تا پایان سال 2026 افزایش یافت. آیا می توان آن را در سال 2027 ادامه داد؟",
+    "timestamp": 1798730102000,
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFFVUDlWSGY1ckpMck4tYVh1TTJPdUpvZnlVaFFza08xTGl5bDBrbWtCRGM0ckFON0VRSGt2b3hjS2NmTjg5dU9xN0hYWVl0NGpiWTJrSUpwR3lSOVBxMTFkSFhfOWt6Z1ZYN3RuWGhGRlBoOW9VZ09aazR6NlZhUHk1XzBpRklxS3BDUzZXSnVzYnFjVmJDakI1TVZ1Zw?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "916723648713474",
-    "account": "ClashReport",
-    "authorName": "ClashReport",
-    "category": "policy",
-    "textOriginal": "Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check",
-    "textPersian": "دعوی حقوقی کلاس Anthropic در مورد بررسی پنهان دستگاه دسکتاپ کلود",
-    "timestamp": 1798718640000,
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5",
+    "id": "329797400538673",
+    "account": "X",
+    "authorName": "X",
+    "category": "llm",
+    "textOriginal": "An OpenAI founding member will teach you to build your own GPT. For free 🤯 His name is Andrej Karpathy. He also led AI at Tesla. He put the whole thing on YouTube. 8 videos, about 14.5 hours, no paywall. (Save this for your next free weekend) Here's what",
+    "textPersian": "یکی از اعضای موسس OpenAI به شما آموزش می دهد که GPT خود را بسازید. به صورت رایگان 🤯 نام او آندری کارپاتی است. او همچنین هوش مصنوعی را در تسلا رهبری می کرد. او همه چیز را در یوتیوب گذاشت. 8 ویدیو، حدود 14.5 ساعت، بدون پرداخت. (این را برای آخر هفته رایگان بعدی خود ذخیره کنید) در اینجا چیست",
+    "timestamp": 1798729383000,
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sN2E4djZaVlVZY2M1YmZ6X2Y4YVNDMVFoQUVkLWh4OXM4dUczWHprcU9kNlJLUGRkNXZTQkpHY042WnNpUThReW5ZUkw3V19TMlpIdF9keHFyNWhKU2s0SA?oc=5",
+    "sourceName": "Andrej Karpathy (X)",
+    "translatedFrom": true
+  },
+  {
+    "id": "178906792162727",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "llm",
+    "textOriginal": "ChatGPT Desktop uploads local code with training and analytics off",
+    "textPersian": "ChatGPT Desktop کدهای محلی را با آموزش و تجزیه و تحلیل غیرفعال آپلود می کند",
+    "timestamp": 1798729285000,
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "983772212124223",
+    "account": "GlobeNewswire",
+    "authorName": "GlobeNewswire",
+    "category": "tools",
+    "textOriginal": "AI Trends to Watch in 2027: Agentic AI, Generative AI and a",
+    "textPersian": "روندهای AI برای تماشا در سال 2027: هوش مصنوعی عامل، هوش مصنوعی مولد و الف",
+    "timestamp": 1798729200000,
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOSE1teVFQYzMzdGIyUHFpQl9OaXllZ2F3b2pjbFR2OTNMdUQ3ckxCZDVLZUd3dk5GS1JQX3k3N0tuV3NsU0NzY2xodTQ3RlVxUElRZWZaUjM5TTVBMDlnb2s4RGVoZEFSN1RXWkNadHlFU1Y4ZGdPS3diUzZZOGZNQV9VV29EYVN5Tk1ERXJTbElqY1FTTEN5cWJXcl9vRTZHdGVoX24wUDFYUnhZUk90bFhhdmN6ZUU5VmFSUzVDakNzU0FTN1U1aklkWHJyWWJ0S3kxblJ4ZnRtUjJQeHZ0b3VldjRyc0trbDBwTWxvRkVwVXFqaU1VZEtOQm0taGFxdEZMcmR3cmhZQ1p2aUM5a015YTNPeTgxX01TV1pUQ0pUd2dsaG5WYkhxc21TSEVHbFpOQ2JtOWhBdEJRcDZEMFBR?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "368406500160805",
+    "id": "590097409222432",
+    "account": "Los Angeles Times",
+    "authorName": "Los Angeles Times",
+    "category": "llm",
+    "textOriginal": "AI encryption fears grow as Google investigates Gemini code theft",
+    "textPersian": "با تحقیق گوگل درباره سرقت کد Gemini، ترس از رمزگذاری هوش مصنوعی افزایش می یابد",
+    "timestamp": 1798728780000,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTlJXzd0OWRZRHEtcGE5V0w0ajdfOTVGRjVucW1iQ2hBdDFocE5CVFJuNnBuVi1tWWsyRVRSM1N6cEUwX2d4SnduNW5adFdWQlFHQ3FNYllETTJ3S0ZGeTdSakNYbkxBbkg0YW9lTDNIZGZmRGQxbXVXM3RsTldXejdqdWp6NU9iNExMaXJfUDNTX1RlVlpZeEdKS0ZMbmlXVTdFVmt4QVdzWEZMUFhnZTg0Mk5xQQ?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "447967598979004",
+    "account": "Yahoo Finance",
+    "authorName": "Yahoo Finance",
+    "category": "business",
+    "textOriginal": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
+    "textPersian": "SpaceX هوش مصنوعی Anthropic را برای Grok «پس از گرفتار شدن» از دست داد. TeraWulf، صاحبخانه 19 میلیارد دلاری Anthropic، می تواند برنده شود",
+    "timestamp": 1798728681000,
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXhIMjA0ZkFQeHJ4cFhWLUVvT2VzTjlSZURlZXhRSnJ5NkgzV3lnYmVRSVJBMnZsTFJVN0ljV28wZ1pGVnJaaktrRXhPZ2Y2QUxDNkRZTXA2RnJWSjc3Z1NNbms3T2FKX1Y3eWpfMjB6RHJJYlJZV2lpaU1jSHUzZ1NrZ2x0aEYxeXZPY2NCSlBWTVRwdFVNWQ?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "612715768889406",
+    "account": "Investing.com",
+    "authorName": "Investing.com",
+    "category": "news",
+    "textOriginal": "Why is Anthropic stock sliding today?",
+    "textPersian": "چرا سهام آنتروپیک امروز در حال کاهش است؟",
+    "timestamp": 1798728134000,
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmludFFVMzZTUUtoV2I4MGZrcVlTb28tSnprSGo4SWw0WjhRZWtzeHIwelZzQ3U0VTIzeVFtSGd5LUYtWE5iSS1uRzExeC1NSDNtTVFNWXVTcHAwRklnUFBKQndKWmoyM29JbE9DYXItWGc3Vi1lNXNCd3R0YWdTVkhPNHJHc29laU5jc1MtT3o5aGNvOWp3SDZzU0Q1bHM?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "751353378981519",
+    "account": "24/7 Wall St.",
+    "authorName": "24/7 Wall St.",
+    "category": "news",
+    "textOriginal": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic",
+    "textPersian": "ایلان ماسک می گوید: \"من آنها را قطع کردم.\" سهام آنتروپیک در یک ماه 43 درصد افزایش یافته است. در اینجا معنی آن برای یک فرد 62 ساله با 150000 دلار در آنتروپیک چیست",
+    "timestamp": 1798726260000,
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdlFydXNoTV9UbkJ5U1kzNS1uSU1wcFRkU0RlTFdDXzNlWHJLc2hTS2VfWXh6MTZIQkVVYzZob0h6RDJnYUw4R1NlbS1hN1pZMHhJb0hGYkYwR3VHNDZvRm9OX2xSZkhxNVV5VVNZdXk2bjRRLV9Ta1lqR2VNYWFrNW8ycW1BZXY2dmtEcmVGdkJWTnZNVUZPbTdFaGg4bTYwbVAxZ3gzN1U5YkxXMDFSQnNtSFI2QTdycV9QNW1CalM4MGxqeUlpV2x1eURDV2VXdjdYQTBtcjZQM3hIZzA2aXBVNmpwSnE5aVhObG9xYmY5Ql9mdFpHNjVfSjN5RjN4UXc?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "797036605979270",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "news",
+    "textOriginal": "\"Good Enough\" Local Inference on Mac",
+    "textPersian": "استنتاج محلی \"به اندازه کافی خوب\" در مک",
+    "timestamp": 1798725876000,
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "436289474608308",
     "account": "https://internationalfinance.com/",
     "authorName": "https://internationalfinance.com/",
     "category": "llm",
@@ -48,31 +372,31 @@
     "translatedFrom": true
   },
   {
-    "id": "631604881681285",
-    "account": "Yahoo Finance",
-    "authorName": "Yahoo Finance",
-    "category": "llm",
-    "textOriginal": "A hacker stole Gemini AI code from Google. What comes next?",
-    "textPersian": "یک هکر کد هوش مصنوعی Gemini را از گوگل دزدید. بعدش چی میشه؟",
-    "timestamp": 1798718400000,
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53Vy1zY3ktaXQyVWh5WWh4U1FTYWJMSEVINkQxRnFaSU1HZ3hwemI2N0VORTVxNFNBQVRIeDVHeTMxU1VETWRTb3JPeWdCSk1MTHdMLWcxQlNsWlUzc3VOUm5HdHpyNXB6S3RBT3NjeXNxeGlrOXBFU0UzWGYxU1E?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "746060298306092",
-    "account": "Yahoo Finance",
-    "authorName": "Yahoo Finance",
+    "id": "124955430305464",
+    "account": "MarkTechPost",
+    "authorName": "MarkTechPost",
     "category": "news",
-    "textOriginal": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
-    "textPersian": "ایلان ماسک با 130 تریلیون ادعای خیره کننده به گزارش Anthropic پاسخ داد",
-    "timestamp": 1798715387000,
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEduZ2pHbDJFVGZKcTNXXzBudXdINHdHMC1hcHh6SmVaa0hoN2xlU0w5azNmeklNV011eVJwLU9DUzlQc2hDLXVpNGxlVGp2dThwQzVFZ0NobjIxZDlhR2RBUUQ0emYyOEZfdTJ3U0NMSXVoOGNXUWM1MGYwS3dHVDVSMjhvOHhOVXFCckpWN2RQNXVFd3NKdU5n?oc=5",
+    "textOriginal": "AI in 2027: What to Expect, and How We Got Here From 2020",
+    "textPersian": "هوش مصنوعی در سال 2027: چه چیزی را باید انتظار داشت و چگونه از سال 2020 به اینجا رسیدیم",
+    "timestamp": 1798713197000,
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qa3NMd0xuc1plN29STDBCeVEwT1dtemFVT3JmNFBkZW9aOXpVNVk5ejQ4Uy1KY2RFMENjMFd6ejhEb1FZc01JeTF2TFR0Vms3Y0k3TFNSWXhJMll5REJlRNIBYEFVX3lxTE5qa3NMd0xuc1plN29STDBCeVEwT1dtemFVT3JmNFBkZW9aOXpVNVk5ejQ4Uy1KY2RFMENjMFd6ejhEb1FZc01JeTF2TFR0Vms3Y0k3TFNSWXhJMll5REJlRA?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "313810907093437",
+    "id": "505202234258909",
+    "account": "Carrier Management",
+    "authorName": "Carrier Management",
+    "category": "code",
+    "textOriginal": "The AI Imperative for Insurance and Pension Software Companies",
+    "textPersian": "AI Imperative برای شرکت های نرم افزاری بیمه و بازنشستگی",
+    "timestamp": 1798711466000,
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVV3c1JrRFdxNGw3V3dRbUQyMWpkeTBTa1JSeTBSaFc5VDZlSkFjb3ZGYmpTamVoZVFvUVVsNlBsd21hTEdQRnhidUxxaDBTMGkybnI5amh6Z3l3RlhwVGdhbDB0Z0xubFdtV0F2Q1FuaGYySlloU1Y1T2hRTXRFM2dncklHWXRRNnRhSjFwbnlQb2taclNBYk8wU1J0ekd2RHF5b3Q0ZFJVQU9xU01YdzhoM252dW5HSjhibFl3?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "119837188903471",
     "account": "Business Insider",
     "authorName": "Business Insider",
     "category": "code",
@@ -84,31 +408,19 @@
     "translatedFrom": true
   },
   {
-    "id": "472448334944107",
+    "id": "834938149299624",
     "account": "Revista Merca2.0",
     "authorName": "Revista Merca2.0",
     "category": "llm",
     "textOriginal": "From AI operations to model control: these are the new junior-level jobs being created by artificial intelligence",
     "textPersian": "از عملیات هوش مصنوعی تا کنترل مدل: اینها مشاغل جدید در سطح پایین هستند که توسط هوش مصنوعی ایجاد می شوند",
-    "timestamp": 1798710496000,
+    "timestamp": 1798710444000,
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnpOV0FZX1Vja201dDZoX0VFeS00b0RBT0tsTGZFSy1venJveF9GVW5wZkt6R0hVeFZWUUVzeXlRekJXVk1hczU4MDN2T09qc084MnRWMVkzSmx6Yy1IM184MTJpMVZrT1JjUnhVWUR5N3VhZEVHbXV3d2YtcW1mZFJCM3VyMERObUFZZVgwS0E4YW0xcFM1bjFIVWNXWWY0NVA5Tnp6ZnJnTlNLOGlaMkNoeXBlUHRWcGs3WEx3UkxkbVkyZE5MREdlMFBYbW5mUkdz?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "260287902566612",
-    "account": "Business Standard",
-    "authorName": "Business Standard",
-    "category": "news",
-    "textOriginal": "AI and jobs in 2027: What Microsoft, OpenAI and Nvidia chiefs predict",
-    "textPersian": "هوش مصنوعی و مشاغل در سال 2027: آنچه روسای مایکروسافت، OpenAI و Nvidia پیش بینی می کنند",
-    "timestamp": 1798710331000,
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ2xQY3p1NFdwMzJOTHF5dDNzcWNZdXhNUXhjS1BwZktHcUxYOC0wbmNsckZ5NUd5cERVZTQteDVjNlQ1QmxLZGRxTVloSlpldEZWVE9qZ0s1VzREMEtIVkUza1VaRFlnNWswUEZFc2FlTHNJaHF3MV95VFo4dzBNa2NKT0s4bmh5LWhITHl4Uk1reXlLU3FiSDd3UjAyVnB3WUkxcEJkaXdUQWcyaHJheHp2a3g3TUtxbVllVUtmSXFGNVRfby1PX2FsUWN4alZVYlRRWWlSekQzc0ZocFRmc1lVSnZZMTlXYjBMSNIB8gFBVV95cUxOS1ozX3V4eDlJYkFDTldGZ1VtaVVOUEppX0F5dERzS013d0d0TnlKNVhqTFNjamNiUG5Qc1BHd2E2cTdwaGFkcWUxQWVSMTVFU2pJTlYxRFNENng0aGJ2aHB2eUF2aDR6OW0wOXZFcThTS0MzeFVUeGxVaE5JQ2Fubm5zSDBMbUlSbTFtOFpZRm5EZVdCbmJ3TTg3RFJzYXRkZ0ZnRk10X2t6cWJWYThRT2hnaTROOFEwSW5yUEVnTXJ3ME14UjlMcFVxNEVuejVCR2c5bTRwVWRyYzh6OVZ0c09qc19FWnpNM2twZV82eG9xUQ?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "304940619228846",
+    "id": "593473478937973",
     "account": "The American Bazaar",
     "authorName": "The American Bazaar",
     "category": "imagevideo",
@@ -120,19 +432,7 @@
     "translatedFrom": true
   },
   {
-    "id": "154030596748020",
-    "account": "Hacker News",
-    "authorName": "Hacker News",
-    "category": "news",
-    "textOriginal": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-    "textPersian": "\"آکادمی\" سریلانکا صدها نفر را آموزش می دهد تا بریتانیا را با نفرت ناشی از هوش مصنوعی سیل کنند.",
-    "timestamp": 1798708593000,
-    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-    "sourceName": "Hacker News",
-    "translatedFrom": true
-  },
-  {
-    "id": "40431633678239",
+    "id": "890965315453760",
     "account": "The Indian Express",
     "authorName": "The Indian Express",
     "category": "llm",
@@ -144,19 +444,19 @@
     "translatedFrom": true
   },
   {
-    "id": "937411074414470",
-    "account": "Nasdaq",
-    "authorName": "Nasdaq",
-    "category": "imagevideo",
-    "textOriginal": "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch.",
-    "textPersian": "تا 303 میلیون سهام دیگر Anthropic را می توان از 5 ژانویه به فروش رساند.",
-    "timestamp": 1798707480000,
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHdRYmV6X2xKMDdWemhCWVp6OVVJT0ZJWkIyeHBjVXoyek95SUR6VFVUaXhnR2hKNlRpbHdfQl9GMjFNZHFvZ3htV3VJbXFid010bjhXNll3MGQ3QkRXWDFwUktCNE9uT2lsQ2RlX0I2X2dJcjRXcWo2TzYxVEE2TF90TnZ1TW1XcHhVME9ublVwNmlsaDJsdkJmOHdLSzlRN2lPakVoZEwxTWdZdHhXejBfNXVNM1FwQThN?oc=5",
+    "id": "203833381597022",
+    "account": "Euronews.com",
+    "authorName": "Euronews.com",
+    "category": "code",
+    "textOriginal": "Anthropic blocks attempted cyberattack following Google AI code theft",
+    "textPersian": "بلاک های آنتروپیک به دنبال سرقت کد هوش مصنوعی گوگل، اقدام به حمله سایبری کردند",
+    "timestamp": 1798707533000,
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "892780464534104",
+    "id": "771281297829390",
     "account": "The Hacker News",
     "authorName": "The Hacker News",
     "category": "llm",
@@ -168,31 +468,7 @@
     "translatedFrom": true
   },
   {
-    "id": "158140927227978",
-    "account": "Hacker News",
-    "authorName": "Hacker News",
-    "category": "llm",
-    "textOriginal": "Claude Sift Beacon Evidence",
-    "textPersian": "کلود سیفت بیکن شواهد",
-    "timestamp": 1798707046000,
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "sourceName": "Hacker News",
-    "translatedFrom": true
-  },
-  {
-    "id": "88980248449099",
-    "account": "The Motley Fool",
-    "authorName": "The Motley Fool",
-    "category": "imagevideo",
-    "textOriginal": "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch.",
-    "textPersian": "تا 303 میلیون سهام دیگر Anthropic را می توان از 5 ژانویه به فروش رساند.",
-    "timestamp": 1798706282000,
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMG5OU3hSN09wLVFYUG1zbnBiUW9SNW4yVHJHWThTRGRyUFZUREJoMzIxZUk1V2pHTGJYN19idmpxOUkxY2lfMXBYcW1QblBuc3RqT1kyaDZ5cVA5NS1nVkNLQkhJVFhtTVNNWUppbElxZWlvcjZIUGswWXJPMTFOWVpuckJidDkyLTBLTUh2UVFSb3hEZWMwQVBDQ0I0WDkzd1JWc1gwbnpsNnBUNllhWU1ZUzczWlRZVWJBbFdwRlUxTHdvZi0wYmRyY2drSUNjNDZrdmlibHRWdmpyYTQ0ZVdMVmwtRVdfNUdiWkhMWQ?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "951268332668319",
+    "id": "347467733085897",
     "account": "MarkTechPost",
     "authorName": "MarkTechPost",
     "category": "llm",
@@ -204,31 +480,19 @@
     "translatedFrom": true
   },
   {
-    "id": "601652011573394",
-    "account": "Hacker News",
-    "authorName": "Hacker News",
-    "category": "tools",
-    "textOriginal": "California outlaws free AI tools that won't tag your pictures",
-    "textPersian": "کالیفرنیا ابزارهای رایگان هوش مصنوعی را که تصاویر شما را برچسب گذاری نمی کنند، غیرقانونی می کند",
-    "timestamp": 1798704001000,
-    "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-    "sourceName": "Hacker News",
-    "translatedFrom": true
-  },
-  {
-    "id": "614594912115738",
-    "account": "The Japan Times",
-    "authorName": "The Japan Times",
+    "id": "681235976982552",
+    "account": "AI Insider",
+    "authorName": "AI Insider",
     "category": "news",
-    "textOriginal": "Generative AI certification test gains popularity as Japan lags in AI adoption",
-    "textPersian": "با عقب ماندن ژاپن در پذیرش هوش مصنوعی، تست گواهی هوش مصنوعی مولد محبوبیت پیدا می کند",
-    "timestamp": 1798702996000,
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWpZUDBZVXFudDJXNjZVaFlZQXdaTEx6bXgzanF0UC14RUZpV3A4SC1NeHJSVUhjdDRleVB1bkhpU0czME5rN3F0UDlSOU96MnBQNFZQUjJRQ3ROclZrUjJzZGhwc2FIX3ZyNXFBME1UdnNzeXFKQWQ1UVZzZGI0TkxCV2dWUTZjazhRbzlwME9ERnoxNlJwcVlR?oc=5",
+    "textOriginal": "Terray Announces $157M Oversubscribed Series C Financing to Advance Agentic AI-Empowered Small Molecule Drug Discovery",
+    "textPersian": "Terray از تامین مالی بیش از حد 157 میلیون دلاری سری C برای پیشبرد کشف داروی مولکول کوچک مبتنی بر هوش مصنوعی خبر داد.",
+    "timestamp": 1798702931000,
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN1FOUDVFNUw5SVRWbFB1Vm9rcGpBcUVTMlFOa0lQVURZWmlHYUVaSTdxREFMVXlwU0RiSlhwNGF4ZjhHdG1LSXBTeDd4TUszNW0zN2xueHpUU2V6Ri1VeHdqajRheFRXZzlTR1dLZGpNc2MzWUJBazBZNV9aUE5wb2lsb182QzFHM05sVjc1bzNBODBod1BhTTFzTXZMUHFpUTQxbzh3OVlDa21IWHV4bW9RY2tnWm9RX09Hc2xDbXE2dHFmSVEwZ3pfZFlkSXVTdTNkWHhkWldtU2oydFZYZkRoWkNlN1drcFdR?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "930904038259287",
+    "id": "633466008724224",
     "account": "Chosunbiz",
     "authorName": "Chosunbiz",
     "category": "news",
@@ -240,7 +504,7 @@
     "translatedFrom": true
   },
   {
-    "id": "175072551982182",
+    "id": "905457227379427",
     "account": "Politics Today",
     "authorName": "Politics Today",
     "category": "imagevideo",
@@ -252,7 +516,7 @@
     "translatedFrom": true
   },
   {
-    "id": "800706063821499",
+    "id": "536798323583254",
     "account": "South China Morning Post",
     "authorName": "South China Morning Post",
     "category": "news",
@@ -264,31 +528,19 @@
     "translatedFrom": true
   },
   {
-    "id": "835266272764095",
-    "account": "Technology Org",
-    "authorName": "Technology Org",
-    "category": "tools",
-    "textOriginal": "“Everyone wants to use AI. But we lack the tools to control it”",
-    "textPersian": "\"همه می خواهند از هوش مصنوعی استفاده کنند. اما ما فاقد ابزار کنترل آن هستیم.\"",
-    "timestamp": 1798695000000,
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1keEtDRVVJUHZNd09xc1lOdjZwdVlycWpneFc3Z0lReVJiTTdaR0h6YVhsWUptRWpBNGlCaERJX1B2eVlvYkh5ZzJqZTVkWjYyRWRDQ3FpWEVFdm0xdGh2TGFDblVUMUhYM2RoX1BHaUk4Y2pHcG9qSg?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "927748223780523",
-    "account": "Reuters",
-    "authorName": "Reuters",
+    "id": "700756877485824",
+    "account": "GlobeNewswire",
+    "authorName": "GlobeNewswire",
     "category": "news",
-    "textOriginal": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-    "textPersian": "انحصاری: شخصی می گوید که آنتروپیک تلاش های ناموفق هک را تقریباً همزمان با نقض هوش مصنوعی گوگل مشاهده کرد.",
-    "timestamp": 1798688947000,
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+    "textOriginal": "AlfieHoldingsLimited Launches Alfie CrossSignal: AI Model Comparison Framework for Financial Market Analysis",
+    "textPersian": "AlfieHoldingsLimited Alfie CrossSignal را راه اندازی کرد: چارچوب مقایسه مدل هوش مصنوعی برای تحلیل بازار مالی",
+    "timestamp": 1798699287000,
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTE5ISVA2dnFTQkUyT05kcjJzS0FJOTh1R2Z3OEI1aTA3ZHl2VjdiS1VSazdmUERmTGZVTUlYWWl0OUtKa09vVHFKSFRlcmZZTnJxZFh6WHY3Q3ktcUZxcWtlV3BiMC05TjZYejN0NXo3WWpZaml2Z3B6b2NGNkNwVzRQUjVxQldXOGc2Z21sNU9oUXBqOS1waXFfN2wxazFKendhNUVkbkR0OHNTWEhNVmo0d3FnS283dmo3R3F2Q2xCMUw1TURYOWdMVk00U19Za09WMDVaajZNRHZucXBCVC1pOHNSX3hUeWsyOTNaTWRQUVo0ZGZfNWVONVJSQlBpQ3E4OWZIYzR2MjQ?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "407691557630749",
+    "id": "977831513593974",
     "account": "The Hill",
     "authorName": "The Hill",
     "category": "news",
@@ -300,31 +552,19 @@
     "translatedFrom": true
   },
   {
-    "id": "152732914130149",
-    "account": "SiliconANGLE",
-    "authorName": "SiliconANGLE",
-    "category": "news",
-    "textOriginal": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
-    "textPersian": "گزارش: اسپیس ایکس دسترسی کارمندان به مدل‌های آنتروپیک را به دلیل تقطیر هوش مصنوعی به حالت تعلیق درآورد",
-    "timestamp": 1798673820000,
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTcwdV83U0o1S0RDNUdoSkpkZmpvLWlDLVlpUkpjel8ySnU4V0ZTWkRWTkh0ZUlaTndXWmlXVDZrV3ZXQjBXbE81VGp3TzM0YlNwRW9qRTEtZVFfSkRydDlsRlVXelRES0daT2hrUDBMWmZVdG00dl9nX2QyZURqQ1JZc215WkQ0ZEJ6aEdjc19xeHdacGpDTXFRUjdwaW82clI4dHdVTERaNFZkZmloVFdGYzVQcXRLSEE?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "283440994814426",
-    "account": "Mashable",
-    "authorName": "Mashable",
+    "id": "2593932294239",
+    "account": "MarkTechPost",
+    "authorName": "MarkTechPost",
     "category": "llm",
-    "textOriginal": "Google hacked: Code stolen from two Gemini models",
-    "textPersian": "گوگل هک شد: کد از دو مدل جمینی به سرقت رفت",
-    "timestamp": 1798669793000,
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
+    "textOriginal": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+    "textPersian": "15 بهترین هارنس مامور مقایسه شده: مدل مشابه، بیل متفاوت",
+    "timestamp": 1798670423000,
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fYzB5WTBiTE9vemtDYUlNYU9fVnBubnYweHVfRUZYWDlXbmJiekxiR2FVOUxlTkt0b2VwalU5UVRLRUgybmllRWlGZ19WbFdWX0h6RmhYM2FVaEk3RUNpczQwZERnNDNJbnBJN0hmbU9yVFhhMV9MVHR30gF6QVVfeXFMTl9jMHlZMGJMT296a0NhSU1hT19WcG5udjB4dV9FRlhYOVduYmJ6TGJHYVU5TGVOS3RvZXBqVTlRVEtFSDJuaWVFaUZnX1ZsV1ZfSHpGaFgzYVVoSTdFQ2lzNDBkRGc0M0lucEk3SGZtT3JUWGExX0xUdHc?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "499305805759654",
+    "id": "19301704060955",
     "account": "PYMNTS.com",
     "authorName": "PYMNTS.com",
     "category": "llm",
@@ -336,7 +576,7 @@
     "translatedFrom": true
   },
   {
-    "id": "505963448828634",
+    "id": "225085492778037",
     "account": "Nasdaq",
     "authorName": "Nasdaq",
     "category": "imagevideo",
@@ -348,7 +588,7 @@
     "translatedFrom": true
   },
   {
-    "id": "393248661856763",
+    "id": "395204936197451",
     "account": "Bloomberg",
     "authorName": "Bloomberg",
     "category": "news",
@@ -360,7 +600,7 @@
     "translatedFrom": true
   },
   {
-    "id": "703108579570775",
+    "id": "473430523173054",
     "account": "PYMNTS.com",
     "authorName": "PYMNTS.com",
     "category": "tools",
@@ -372,43 +612,7 @@
     "translatedFrom": true
   },
   {
-    "id": "979239445686413",
-    "account": "Investor's Business Daily",
-    "authorName": "Investor's Business Daily",
-    "category": "news",
-    "textOriginal": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models",
-    "textPersian": "اسپیس ایکس پس از گزارشی مبنی بر اینکه کارکنان از مدل های آنتروپیک جدا شده اند، می لغزد",
-    "timestamp": 1798662840000,
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "219033494057446",
-    "account": "The Motley Fool",
-    "authorName": "The Motley Fool",
-    "category": "news",
-    "textOriginal": "Should You Forget Anthropic and Buy Nvidia Instead?",
-    "textPersian": "آیا باید Anthropic را فراموش کنید و به جای آن Nvidia بخرید؟",
-    "timestamp": 1798661642000,
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYzBWX1FlNUhXYzVVVnZiVUktbi1qMlQzeGtMVTFlWGNpdHlmR3RkY1JRQ1Z3YXBDVTl3Y0FPSkJnLXpiY1J5S0lPT095c0c3RWs2NlVma3pHN25kYi1KNlJiU1plQ0NaQW1GbWhkQUZJNW5sVWJGc2JleTZwb2hIb1FsWDd1Sk1yc3Y2U1RmeHhUalpta3prUQ?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "678896859985695",
-    "account": "The Motley Fool",
-    "authorName": "The Motley Fool",
-    "category": "business",
-    "textOriginal": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-    "textPersian": "پیش‌بینی: سرمایه‌گذاری 5000 دلاری در Anthropic که اکنون ساخته شده است، در بهترین سناریو تا پایان سال 2027 به این میزان ارزش خواهد داشت.",
-    "timestamp": 1798660802000,
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcmgtWTQ3MXRaVERZNURkS3RkODNxWDR6MmlhVWZrSzc2TmxPRHBndlpESjFSMmJ1ZllJaXpDcmNlSmpnYjVrVThYMktOSTcyNktSOHdwY2l2WmZOeDJnamhSM3NDNm16WW9ZREpHczFXSUVuRGZfS3JXeG9Fdm85cWtLaTlPVFNjNENqYk5kaUUyRnVXdDNod3Y1MTh1U2I0VERCWjh2TmdFQ2ZucEZsdnhhdUJQODU5YjFyVENuM1F2RUEzVFFjR0xMNmxTWEpZd1dxU252dC1QaEpFRldCcnNQeGV0dkpLRF9ITmFWOFc4MkJxXzZB?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "259460805319668",
+    "id": "652365529273472",
     "account": "Reuters",
     "authorName": "Reuters",
     "category": "news",
@@ -420,31 +624,7 @@
     "translatedFrom": true
   },
   {
-    "id": "680127704655777",
-    "account": "AP News",
-    "authorName": "AP News",
-    "category": "llm",
-    "textOriginal": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-    "textPersian": "گوگل می گوید هکر کد هوش مصنوعی Gemini 4 را در نفوذ کریسمس به سرقت برده است",
-    "timestamp": 1798658220000,
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "9010630861823",
-    "account": "Business Insider",
-    "authorName": "Business Insider",
-    "category": "code",
-    "textOriginal": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
-    "textPersian": "ایلان ماسک می گوید تسلا پس از یک اختلاف کوتاه، قرارداد هوش مصنوعی بلندمدتی را با آنتروپیک امضا کرده است.",
-    "timestamp": 1798657860000,
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekFZOGpTVlFYaUx2VDJ2QVJIclRrLUEtM1h3bGlsUFdULTRpXzVvaThDUGYzZFVZaGpTeWFXb081cjA2SWRtTXNCTjJkRGZ6a3dzeU5kV0h0ZlpjNjdGaDBHUVlfaklfVHVLaFI5X19DUFFyeENGWDAzSGpyeGkzLWd5S2FsQVZJWExEck1YeDlkZ1owYnd6YXY3dUlBcDVxaFppMVV2SQ?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "136766525447793",
+    "id": "729051759178471",
     "account": "The Korea Daily",
     "authorName": "The Korea Daily",
     "category": "imagevideo",
@@ -456,31 +636,7 @@
     "translatedFrom": true
   },
   {
-    "id": "595201648177589",
-    "account": "Barron's",
-    "authorName": "Barron's",
-    "category": "news",
-    "textOriginal": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
-    "textPersian": "گزارش شده که اسپیس ایکس از کلود برای آموزش گروک استفاده کرده است. معامله آنتروپیک آن اکنون ناخوشایند است.",
-    "timestamp": 1798657532000,
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEFoV3VsWTRNRmpjeXUzVEpQRHBkZjhoT2EzYm9HQU1pdVJoc1hDcEhTVTdiVlo5YVBSaUc5emhDQnNsT19vVWVxNFZOdlEwRjhPaEdGU0ZVR2ZObVloWklmVjRxRkdKMF9xajRMeDZPdXA0NlVpRjVvazM4bXRNdkgzNFR2dw?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "474446707546717",
-    "account": "Seeking Alpha",
-    "authorName": "Seeking Alpha",
-    "category": "news",
-    "textOriginal": "SpaceX, Tesla employees briefly cut off from Anthropic AI models over Grok training: report (ANT)",
-    "textPersian": "کارمندان اسپیس ایکس و تسلا برای مدت کوتاهی به دلیل آموزش Grok از مدل‌های هوش مصنوعی آنتروپیک جدا شدند: گزارش (ANT)",
-    "timestamp": 1798657116000,
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1ZXVlBPSU04VGxkXzVILWZKSTFjMVpBd0xMbndITEpfWVdnZjg1cU0wRjFsVFY0aktoeHFXNTZJcnphQTMyank5SUxERFl6Si00YXQwak1CUlNOSFZMWk1Cc3hPYWhJLTRabUxnN1VhdFN1Vl9ZSWZUdVNDZ0x3VVpMQVVlM212b2JHRUhZNmhaSk1qR2dqd2NuOGNsejF6S2IycHBMa0JjdEpYSFBfZkpoRy05ajA?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "999336109380676",
+    "id": "113068538278689",
     "account": "Yahoo Finance",
     "authorName": "Yahoo Finance",
     "category": "news",
@@ -492,31 +648,19 @@
     "translatedFrom": true
   },
   {
-    "id": "349594209480810",
-    "account": "Android Police",
-    "authorName": "Android Police",
-    "category": "llm",
-    "textOriginal": "I asked Gemini, ChatGPT, and Claude for my 2027 goals; one AI knew me best",
-    "textPersian": "از Gemini، ChatGPT و Claude برای اهدافم در سال 2027 سوال کردم. یک هوش مصنوعی من را بهتر می شناخت",
-    "timestamp": 1798656317000,
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTNDQ3NsTXkwWTJ5a3lxNjc3UkEtT0lpMi1uMkZEdnU2bjdDTmVmMW1SZW9xemZvRTVLTm5lN2twZlBBa190V0xMOF9OZDhjeTFFYWFheE52SFRjNGpHaUtJUzNyX3BxT2VRRFlySTIydnMzTGkwOS1hUUFCVWo1NHBwNDVRcW91YkEyZw?oc=5",
+    "id": "31487341245609",
+    "account": "Reuters",
+    "authorName": "Reuters",
+    "category": "news",
+    "textOriginal": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+    "textPersian": "انحصاری: شخصی می گوید که آنتروپیک تلاش های ناموفق هک را تقریباً همزمان با نقض هوش مصنوعی گوگل مشاهده کرد.",
+    "timestamp": 1798655640000,
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
     "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "322633732375959",
-    "account": "MarkTechPost",
-    "authorName": "MarkTechPost",
-    "category": "code",
-    "textOriginal": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-    "textPersian": "Google Cloud Open-Sources SpannerCG، یک نمودار کد برای عوامل کدنویسی",
-    "timestamp": 1798654529000,
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVHc2OTd4b3AzQUhqb0t6dmpReE1EZVNHS05HMkpKOXNyMmpPQnZDZGJ4QXJLTi1tWVFNNXdXVUJRVFJHMkd1NTh0VnU5amZrYnh4WmZNbFhRWXNZM3BPSUhGZ0lBelUwemtYeUdMYnd0TllvUWlSNXBrOGJvX3g2UmpzYmV4OUlUYk9VbUlna0NKM2w0bGfSAZYBQVVfeXFMTVR3Njk3eG9wM0FIam9LenZqUXhNRGVTR0tORzJKSjlzcjJqT0J2Q2RieEFyS04tbVlRTTV3V1VCUVRSRzJHdTU4dFZ1OWpma2J4eFpmTWxYUVlzWTNwT0lIRmdJQXpVMHprWHlHTGJ3dE5Zb1FpUjVwazhib194NlJqc2JleDlJVGJPVW1JZ2tDSjNsNGxn?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "411244712898078",
+    "id": "153785712618482",
     "account": "Above the Law",
     "authorName": "Above the Law",
     "category": "tools",
@@ -528,7 +672,7 @@
     "translatedFrom": true
   },
   {
-    "id": "746694210552233",
+    "id": "804164092506758",
     "account": "CNBC",
     "authorName": "CNBC",
     "category": "llm",
@@ -540,19 +684,7 @@
     "translatedFrom": true
   },
   {
-    "id": "998060694996166",
-    "account": "Hacker News",
-    "authorName": "Hacker News",
-    "category": "tools",
-    "textOriginal": "Shrooms.md – recreational drugs for your agent",
-    "textPersian": "Shrooms.md – داروهای تفریحی برای نماینده شما",
-    "timestamp": 1798648475000,
-    "url": "https://github.com/xraymemory/shrooms.md",
-    "sourceName": "Hacker News",
-    "translatedFrom": true
-  },
-  {
-    "id": "521239359795903",
+    "id": "474169940983879",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "llm",
@@ -564,7 +696,7 @@
     "translatedFrom": true
   },
   {
-    "id": "751077505874902",
+    "id": "207626309866862",
     "account": "Fortune",
     "authorName": "Fortune",
     "category": "llm",
@@ -576,7 +708,7 @@
     "translatedFrom": true
   },
   {
-    "id": "84646121393155",
+    "id": "307766715988296",
     "account": "The New York Times",
     "authorName": "The New York Times",
     "category": "news",
@@ -588,7 +720,7 @@
     "translatedFrom": true
   },
   {
-    "id": "692487295810348",
+    "id": "256916350418796",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "llm",
@@ -600,7 +732,19 @@
     "translatedFrom": true
   },
   {
-    "id": "927972027026723",
+    "id": "602626963533304",
+    "account": "Towards Data Science",
+    "authorName": "Towards Data Science",
+    "category": "llm",
+    "textOriginal": "Claude Wrote the Facts, Prolog Did the Reasoning, and It Beat RAG 0.968 to 0.861 F1",
+    "textPersian": "کلود حقایق را نوشت، پرولوگ استدلال را انجام داد و RAG 0.968 را به 0.861 F1 برد.",
+    "timestamp": 1798641102000,
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3dvVkxhT2w2MW1wWkpmQ0FPM1B1Y19OMW9zNFVJTHdoRnMxUEhTRmlEQy1jcFVSSGI1R09VczFrX2xjMXZnZkN0ci1ETG51VVpSUHVNcGxFRzZxS281bW1DWlhLTlNtcXlGaGZ3ZlRTSThmY0NFeHR6cWp5R1FkVW9JRlVObTRvQ0NONDNwZ0NXNjZLNGc?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "358822981899816",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "llm",
@@ -612,7 +756,7 @@
     "translatedFrom": true
   },
   {
-    "id": "359520854818389",
+    "id": "849185667461436",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "news",
@@ -624,19 +768,7 @@
     "translatedFrom": true
   },
   {
-    "id": "258943177162195",
-    "account": "Amazon Web Services",
-    "authorName": "Amazon Web Services",
-    "category": "tools",
-    "textOriginal": "BESIX Watpac saves hours every week with AWS Quick AI",
-    "textPersian": "BESIX Watpac هر هفته ساعت‌ها را با AWS Quick AI صرفه‌جویی می‌کند",
-    "timestamp": 1798640717000,
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YUEQyUkVOZnBxblliNlZfVENZa3hNdURCR2JQRTZmYjhfREN1bzlDN1RLZTlhZFRPek13bU5GeUtYcVN5bEFKckkxVGRtZUpudU5vWVlRZ0RoN1VYQlE4SW9BLXZpeEdfZC1FWkphQ3A1MG1IS1NZc0dR?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "679420563392146",
+    "id": "158260953142277",
     "account": "PBS",
     "authorName": "PBS",
     "category": "llm",
@@ -648,7 +780,7 @@
     "translatedFrom": true
   },
   {
-    "id": "140460819435795",
+    "id": "996836944489945",
     "account": "The Guardian",
     "authorName": "The Guardian",
     "category": "code",
@@ -660,7 +792,7 @@
     "translatedFrom": true
   },
   {
-    "id": "215241241981886",
+    "id": "217798038086130",
     "account": "Fast Company",
     "authorName": "Fast Company",
     "category": "business",
@@ -672,7 +804,7 @@
     "translatedFrom": true
   },
   {
-    "id": "80761461278176",
+    "id": "27827543969710",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "tools",
@@ -684,7 +816,7 @@
     "translatedFrom": true
   },
   {
-    "id": "752669519465005",
+    "id": "890496395341811",
     "account": "BBC",
     "authorName": "BBC",
     "category": "code",
@@ -696,7 +828,7 @@
     "translatedFrom": true
   },
   {
-    "id": "117026488077053",
+    "id": "577662164321673",
     "account": "MarkTechPost",
     "authorName": "MarkTechPost",
     "category": "llm",
@@ -708,19 +840,7 @@
     "translatedFrom": true
   },
   {
-    "id": "220181528334437",
-    "account": "GovCon Wire",
-    "authorName": "GovCon Wire",
-    "category": "business",
-    "textOriginal": "How GovCon Companies Are Expanding AI Capabilities Through Mergers and Acquisitions",
-    "textPersian": "چگونه شرکت های GovCon قابلیت های هوش مصنوعی را از طریق ادغام و اکتساب گسترش می دهند",
-    "timestamp": 1798625305000,
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzBlU3F3bHhIUC13dl9ydkxMTW9tblFyYUxEem9FNnpOSW9zSDFDNC1ac2d0N2pzUmI2ckhXcVUtM3dUTEVRWnpLMHN5Y0pqSEoxSnZ2QWNSdnhuMzVwNVIzcDU3c1VPbjV5aDZhYUVsaUh6bGtxdm5GbXR0SWJrbGVIOGN0cU90YWc?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "646968898766990",
+    "id": "687064290706668",
     "account": "CNBC",
     "authorName": "CNBC",
     "category": "news",
@@ -732,7 +852,7 @@
     "translatedFrom": true
   },
   {
-    "id": "696866303809932",
+    "id": "924203220719099",
     "account": "Al Jazeera",
     "authorName": "Al Jazeera",
     "category": "llm",
@@ -744,7 +864,7 @@
     "translatedFrom": true
   },
   {
-    "id": "426432326866474",
+    "id": "416946331093254",
     "account": "CNBC",
     "authorName": "CNBC",
     "category": "ethics",
@@ -756,7 +876,7 @@
     "translatedFrom": true
   },
   {
-    "id": "874940121387786",
+    "id": "63479429835156",
     "account": "Bloomberg",
     "authorName": "Bloomberg",
     "category": "llm",
@@ -768,7 +888,7 @@
     "translatedFrom": true
   },
   {
-    "id": "812420430987170",
+    "id": "229089364120872",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -780,7 +900,7 @@
     "translatedFrom": true
   },
   {
-    "id": "229894552242653",
+    "id": "974884648211116",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "news",
@@ -792,7 +912,19 @@
     "translatedFrom": true
   },
   {
-    "id": "312877322374829",
+    "id": "295600418091266",
+    "account": "Hugging Face",
+    "authorName": "Hugging Face",
+    "category": "tools",
+    "textOriginal": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "textPersian": "Agentic Resource Discovery 1.0 و Banyan: Connecting Agents to World's Open Data",
+    "timestamp": 1798588800000,
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "sourceName": "Hugging Face",
+    "translatedFrom": true
+  },
+  {
+    "id": "627829033219462",
     "account": "X",
     "authorName": "X",
     "category": "code",
@@ -804,7 +936,7 @@
     "translatedFrom": true
   },
   {
-    "id": "272247193885723",
+    "id": "146306561946684",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "code",
@@ -816,7 +948,7 @@
     "translatedFrom": true
   },
   {
-    "id": "548789119036044",
+    "id": "367971204338384",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "business",
@@ -828,7 +960,7 @@
     "translatedFrom": true
   },
   {
-    "id": "872194994762439",
+    "id": "172554115406854",
     "account": "Reuters",
     "authorName": "Reuters",
     "category": "llm",
@@ -840,19 +972,7 @@
     "translatedFrom": true
   },
   {
-    "id": "431869314025297",
-    "account": "X",
-    "authorName": "X",
-    "category": "code",
-    "textOriginal": "just found deleted AI Coding Agents setup by Andrej Karpathy idk how, but it's still public and f*cking brilliant... this system + other 10 GitHub repos that he shared = new dev stack for 2027 that f*ck 99% others I praying you to paste last image into Claude Opus",
-    "textPersian": "تازه راه‌اندازی عوامل کدنویسی هوش مصنوعی توسط Andrej Karpathy را پیدا کردم، اما هنوز عمومی است و فوق‌العاده است... این سیستم + 10 مخزن GitHub دیگر که او به اشتراک گذاشته است = پشته برنامه‌نویس جدید برای سال 2027 که 99٪ دیگران را به هم می‌زند.",
-    "timestamp": 1798578815000,
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rQ2VFM0FXVklIUWF5bUFUakJYSkZ6UUd4aEhPNWk3aWZpQ1p0ay1mN3pYWVBqbHJORDdibnlPV0h5ZmRfQW1VdndpQ04xX3JRb19odG9yQ09ldm02SUE?oc=5",
-    "sourceName": "Andrej Karpathy (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "607209893848048",
+    "id": "305658129893477",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -864,7 +984,7 @@
     "translatedFrom": true
   },
   {
-    "id": "521459062893375",
+    "id": "173224854126431",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "business",
@@ -876,7 +996,7 @@
     "translatedFrom": true
   },
   {
-    "id": "381420681703496",
+    "id": "157097527777471",
     "account": "Futurism",
     "authorName": "Futurism",
     "category": "llm",
@@ -888,31 +1008,7 @@
     "translatedFrom": true
   },
   {
-    "id": "124630263502882",
-    "account": "Built In",
-    "authorName": "Built In",
-    "category": "imagevideo",
-    "textOriginal": "14 Artificial Intelligence Companies to Know in Dubai",
-    "textPersian": "14 شرکت هوش مصنوعی که در دبی باید بدانید",
-    "timestamp": 1798571769000,
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuOHZRSzQwNk55UFBvX1B6c3M2c2lxY21qbml2QXNVUl94eTJDRGpzN25yVU53MExDdm8tMUstNkVVbUR0Qk1vd3FpSG9GUUNEQ0dLNEdRa1ZFNWx2dG9JUA?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "768848571703552",
-    "account": "X",
-    "authorName": "X",
-    "category": "news",
-    "textOriginal": "They are activities with different modus operandi that need to preserve their differences to be effective, but also need to interact to be effective. What can you teach me about scientific breakthroughs, technological innovation, and technology transfer that I have",
-    "textPersian": "آن‌ها فعالیت‌هایی با شیوه‌های عملی متفاوت هستند که برای مؤثر بودن باید تفاوت‌های خود را حفظ کنند، اما برای مؤثر بودن نیز نیاز به تعامل دارند. در مورد پیشرفت های علمی، نوآوری های تکنولوژیکی و انتقال فناوری که دارم، چه چیزی می توانید به من بیاموزید؟",
-    "timestamp": 1798570806000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16dXVDS0NtSUJrTHY1ZXVZVEtqNHdGNWFxaEdkMmxEVUZIRE9yMU8ya2NJbTdRVlB2UzdWMEF1ZHFLZWd5MHQwTzJ4SDJrRENhTWwzckl3aFUzUlU?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "952542231450596",
+    "id": "887330079477299",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -924,7 +1020,7 @@
     "translatedFrom": true
   },
   {
-    "id": "953073995337514",
+    "id": "822386183627811",
     "account": "WSJ",
     "authorName": "WSJ",
     "category": "llm",
@@ -936,7 +1032,19 @@
     "translatedFrom": true
   },
   {
-    "id": "770724201541087",
+    "id": "136276813929622",
+    "account": "Amazon Web Services",
+    "authorName": "Amazon Web Services",
+    "category": "imagevideo",
+    "textOriginal": "Reuse Layer: What compounds when AI engineers leave the room | Artificial Intelligence",
+    "textPersian": "لایه استفاده مجدد: وقتی مهندسان هوش مصنوعی اتاق را ترک می کنند چه ترکیباتی | هوش مصنوعی",
+    "timestamp": 1798563124000,
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbG5WaHQ2VG5iOGp4NHFVVlVSeUVYRkJqbGVVTlpqVFVnazNibE11VEdSS3BCQ05UZE5RSUJ1Q0Zia2xpY3VZRFduYjFRcFNEcmlKS1pfQnE1T1NTSXZ3UlFtaTJUbHg4Mmt0U2wwSVE0NlhXQm5PeWZDanduWjVDODJVbm9YdUswbFJSVXhmZUZnZzM1d2xmZnQ0czdMczZ3Wm1CRzI5bEpjUQ?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "732361383075968",
     "account": "Forbes",
     "authorName": "Forbes",
     "category": "llm",
@@ -948,19 +1056,7 @@
     "translatedFrom": true
   },
   {
-    "id": "262743826027564",
-    "account": "CBS News",
-    "authorName": "CBS News",
-    "category": "llm",
-    "textOriginal": "Hacker stole code from 2 of Google's Gemini AI models",
-    "textPersian": "هکر کد 2 مدل از مدل های هوش مصنوعی Gemini گوگل را دزدید",
-    "timestamp": 1798560900000,
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5udXpNVEpGN3k1aWtLd29TNkt3OWJKM016SmZNdDV1LTlpZml0TXlyWE9PZmRubHg0eHZvTmE5TG5GWlRKMXpnUW01T3hNUUtMQnRfdl9VTnp2a0JsakZnS3dDSXlGdmJSd3dtVVMzZUtWOG5FWGJYMTBn?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "102704121817636",
+    "id": "917182015278982",
     "account": "CNBC",
     "authorName": "CNBC",
     "category": "llm",
@@ -972,7 +1068,7 @@
     "translatedFrom": true
   },
   {
-    "id": "715442110517468",
+    "id": "390149343679030",
     "account": "The Hacker News",
     "authorName": "The Hacker News",
     "category": "llm",
@@ -984,7 +1080,7 @@
     "translatedFrom": true
   },
   {
-    "id": "228851742318535",
+    "id": "760342068770453",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "business",
@@ -996,7 +1092,7 @@
     "translatedFrom": true
   },
   {
-    "id": "492218543558310",
+    "id": "332114965059561",
     "account": "Phys.org",
     "authorName": "Phys.org",
     "category": "llm",
@@ -1008,7 +1104,7 @@
     "translatedFrom": true
   },
   {
-    "id": "940138064831734",
+    "id": "402099777396045",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "code",
@@ -1020,7 +1116,7 @@
     "translatedFrom": true
   },
   {
-    "id": "789605353545769",
+    "id": "575125387051566",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -1032,7 +1128,7 @@
     "translatedFrom": true
   },
   {
-    "id": "959191856634998",
+    "id": "934362755150484",
     "account": "BleepingComputer",
     "authorName": "BleepingComputer",
     "category": "llm",
@@ -1044,7 +1140,7 @@
     "translatedFrom": true
   },
   {
-    "id": "231028431425229",
+    "id": "60340943102998",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "news",
@@ -1056,7 +1152,7 @@
     "translatedFrom": true
   },
   {
-    "id": "915360879184165",
+    "id": "803917840256292",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "news",
@@ -1068,7 +1164,7 @@
     "translatedFrom": true
   },
   {
-    "id": "619990287566042",
+    "id": "899871143777096",
     "account": "CNBC",
     "authorName": "CNBC",
     "category": "llm",
@@ -1080,7 +1176,7 @@
     "translatedFrom": true
   },
   {
-    "id": "585545383370302",
+    "id": "291598510127526",
     "account": "Healthcare IT News",
     "authorName": "Healthcare IT News",
     "category": "tools",
@@ -1092,7 +1188,7 @@
     "translatedFrom": true
   },
   {
-    "id": "285686221599093",
+    "id": "748033747603725",
     "account": "Yahoo Finance",
     "authorName": "Yahoo Finance",
     "category": "llm",
@@ -1104,7 +1200,7 @@
     "translatedFrom": true
   },
   {
-    "id": "656133420557793",
+    "id": "538088490409497",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "code",
@@ -1116,7 +1212,7 @@
     "translatedFrom": true
   },
   {
-    "id": "85445488176306",
+    "id": "105588776449556",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "news",
@@ -1128,7 +1224,19 @@
     "translatedFrom": true
   },
   {
-    "id": "27849903433612",
+    "id": "579054794147926",
+    "account": "Hacker News",
+    "authorName": "Hacker News",
+    "category": "research",
+    "textOriginal": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "textPersian": "محقق از دوربین آیفون و هوش مصنوعی برای بازسازی صدا از یک صفحه وینیل استفاده کرد",
+    "timestamp": 1798551198000,
+    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "sourceName": "Hacker News",
+    "translatedFrom": true
+  },
+  {
+    "id": "494423362025288",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "llm",
@@ -1140,7 +1248,7 @@
     "translatedFrom": true
   },
   {
-    "id": "814207884918804",
+    "id": "658559457287285",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "tools",
@@ -1152,19 +1260,7 @@
     "translatedFrom": true
   },
   {
-    "id": "416716543673523",
-    "account": "Nasdaq",
-    "authorName": "Nasdaq",
-    "category": "imagevideo",
-    "textOriginal": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
-    "textPersian": "3 ذخایر تراشه‌های ارزان‌قیمت هوش مصنوعی (AI) که تا قبل از سال 2027 بارگیری می‌شوند",
-    "timestamp": 1798540200000,
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3p0QVBreWhESFlnZE8tRG85cDYzZ1NSWjMtVk5JZDJVVXptZGNVOVdhMDEtcDkwM252QU5iWDc0YTRZUl9FQ20tSHI5V0NPSXIxU25GOUtseXN0dWdOOXFyQTh3a0tZdEFQWkNqWEp0c21GSVZRdkpUdWR5UzNHcndqZEhDTjdQRFg2eGloWWtJQmhaODZrbg?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "350469693255359",
+    "id": "28004399918243",
     "account": "Axios",
     "authorName": "Axios",
     "category": "llm",
@@ -1176,19 +1272,7 @@
     "translatedFrom": true
   },
   {
-    "id": "6980174744298",
-    "account": "The Motley Fool",
-    "authorName": "The Motley Fool",
-    "category": "imagevideo",
-    "textOriginal": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
-    "textPersian": "3 ذخایر تراشه‌های ارزان‌قیمت هوش مصنوعی (AI) که تا قبل از سال 2027 بارگیری می‌شوند",
-    "timestamp": 1798539002000,
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjNDZGNRcl80allBam1yaWNxNkVUMWNCSnZGdmlncDgyb2NfSS1fd3M5QVpGZGg5c1k4aHFEcFRqdkVyWEhCS3FTR0E0YWZIY1lSNWdnUDRkb0YtRkV2cXJuc3hSYWRRZFNyb3VQelhUU2J3d1M4b0RQeXo1c2x4TDVob2FUNzJOTFI1TzlJT21KdUNsSzdZRE85TFpLZGctaUV4M21BUWN1VDZJbU5VQnlOdERWZUNVUTZpUA?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "768507631613485",
+    "id": "369678233407698",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -1200,7 +1284,7 @@
     "translatedFrom": true
   },
   {
-    "id": "115207325152767",
+    "id": "347880281623348",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "ethics",
@@ -1212,55 +1296,7 @@
     "translatedFrom": true
   },
   {
-    "id": "613836248526535",
-    "account": "X",
-    "authorName": "X",
-    "category": "research",
-    "textOriginal": "You are just exposing your complete ignorance of how the research and innovation ecosystem works. Technological innovations do not fall out of the sky like a garden-variety Starship. They are built on fundamental research, largely from academia, often publi",
-    "textPersian": "شما فقط ناآگاهی کامل خود را از نحوه عملکرد اکوسیستم تحقیق و نوآوری آشکار می کنید. نوآوری‌های تکنولوژیک مانند کشتی‌های ستاره‌ای با تنوع باغی از آسمان خارج نمی‌شوند. آنها بر اساس تحقیقات بنیادی، عمدتا از دانشگاه، اغلب عمومی ساخته شده اند",
-    "timestamp": 1798495934000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95OTgyQnljeVZYeWUtSVVKejV0NFVQT0tBd3BBbDBsdlpra3RzU1dibEFyWDBfZjBIcS1Idm9SWXRLRmppYlRTZXd4ZTdYTzFmVEdDNUxWVE1ybE0?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "993057189560235",
-    "account": "X",
-    "authorName": "X",
-    "category": "research",
-    "textOriginal": "Okay then, will you promise that, from now on, you and your staff will not look at candidates' publication lists before deciding whether to hire them for a research position. Oh, that's right, you don't hire research scientists anymore, just engineers, right? Employee",
-    "textPersian": "خوب، آیا قول می دهید که از این به بعد، شما و کارکنانتان قبل از تصمیم گیری در مورد استخدام آنها برای یک موقعیت تحقیقاتی، به لیست انتشارات کاندیداها نگاه نکنید. اوه، درست است، شما دیگر دانشمندان محقق را استخدام نمی کنید، فقط مهندسان، درست است؟ کارمند",
-    "timestamp": 1798495510000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLVElPNzdRVnVDek12WllPNkR1S05wMXdIeHFPa0tnYU85MXgwMjg5RHZMU0VnemZkeHRZbHZuNGtHbDNpWUdiSVB1eFkzenV0NjlUYml5bmNMWkk?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "706209543496669",
-    "account": "Consumer Finance Monitor",
-    "authorName": "Consumer Finance Monitor",
-    "category": "tools",
-    "textOriginal": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
-    "textPersian": "سرویس تحقیقاتی کنگره مسائل جاری در زمینه هوش مصنوعی و مقررات هوش مصنوعی، از جمله پیامدهای مربوط به خدمات مالی را بررسی می کند.",
-    "timestamp": 1798494365000,
-    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "859947434212064",
-    "account": "Federal News Network",
-    "authorName": "Federal News Network",
-    "category": "tools",
-    "textOriginal": "Agentic AI’s cybersecurity wake-up call for government",
-    "textPersian": "زنگ هشدار امنیت سایبری عامل هوش مصنوعی برای دولت",
-    "timestamp": 1798493684000,
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQTV0VWk5ekpMejNGZUdZRzFaTXRRTVZOVjFuZHpUQmRCX2swMEwwUGdmcmNGM0ZhbDZSUm5LZHRYUDBicE9EV2RCa19vT2hRLWtHNC1IcnJHaFFURy1ydEUxRC11TWJLbV9YV0FjVUhxSkI2X2xER0kwUnlNR0J2ZzRGelhkMUZ0c3M0QzlhU1JwYmdqMk1raE1mN1RBQ3BhRjlyMzgtNA?oc=5",
-    "sourceName": "Google News",
-    "translatedFrom": true
-  },
-  {
-    "id": "628332994001710",
+    "id": "6842238321094",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "llm",
@@ -1272,19 +1308,7 @@
     "translatedFrom": true
   },
   {
-    "id": "267779419524835",
-    "account": "X",
-    "authorName": "X",
-    "category": "news",
-    "textOriginal": "I'm not going to waste my time responding to every example. But if you had actually read my statements, not the truncated/out of context versions you list, the full statements, and if you had understood them, you would have realized that they were true when I m",
-    "textPersian": "من وقتم را برای پاسخ دادن به هر مثال تلف نمی کنم. اما اگر واقعاً گفته‌های من را خوانده بودید، نه نسخه‌های کوتاه‌شده/خارج از متنی که فهرست می‌کنید، جملات کامل را، و اگر آنها را فهمیده بودید، متوجه می‌شدید که آنها درست هستند.",
-    "timestamp": 1798493186000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtREFmVGRtTnBjbHlRLTMyUzVHcEI1WE1qR05DNl94bDJGWnBmd0kyWUd4MW1ScXl5Y3JhdDVtMnh0eDlFcDhOMDBOUEZ3MU5nWDN1cFlVbFdncEk?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "189283277688291",
+    "id": "149091128772382",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "business",
@@ -1296,7 +1320,7 @@
     "translatedFrom": true
   },
   {
-    "id": "238330760614966",
+    "id": "93548286254593",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "llm",
@@ -1308,7 +1332,7 @@
     "translatedFrom": true
   },
   {
-    "id": "71348438678280",
+    "id": "275666271830970",
     "account": "Reuters",
     "authorName": "Reuters",
     "category": "research",
@@ -1320,19 +1344,7 @@
     "translatedFrom": true
   },
   {
-    "id": "817582307373360",
-    "account": "X",
-    "authorName": "X",
-    "category": "research",
-    "textOriginal": "@Big_Picture_89 The academic world is mostly filled with irrelevant papers, only sometimes with fraud",
-    "textPersian": "@Big_Picture_89 دنیای آکادمیک بیشتر مملو از مقالات بی ربط است، فقط گاهی اوقات با تقلب",
-    "timestamp": 1798475106000,
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sd2gtVWNNeVlhV3BqSlJhVXJoYW14Uklmd2RPTU0wSDk5WUN6eVkzOS0yNld3bDBLcUEyUTduNWlHeVhBOXZMMFk4eGpkYXlkQ205eGxDQzVtSmFRZFE?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "582647861272494",
+    "id": "921658865864148",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "tools",
@@ -1344,7 +1356,7 @@
     "translatedFrom": true
   },
   {
-    "id": "832583413713637",
+    "id": "902460811168722",
     "account": "The Hacker News",
     "authorName": "The Hacker News",
     "category": "llm",
@@ -1356,19 +1368,19 @@
     "translatedFrom": true
   },
   {
-    "id": "323305960154257",
-    "account": "The Verge",
-    "authorName": "The Verge",
-    "category": "imagevideo",
-    "textOriginal": "2026’s biggest power play",
-    "textPersian": "بزرگترین بازی قدرت 2026",
-    "timestamp": 1798472487000,
-    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-    "sourceName": "The Verge",
+    "id": "598218670882147",
+    "account": "Yahoo Finance",
+    "authorName": "Yahoo Finance",
+    "category": "business",
+    "textOriginal": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
+    "textPersian": "سهام Anthropic افزایش یافته است، در حالی که OpenAI یک مشکل 20 میلیارد دلاری دارد",
+    "timestamp": 1798472676000,
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5",
+    "sourceName": "Google News",
     "translatedFrom": true
   },
   {
-    "id": "387416012012013",
+    "id": "737839767337288",
     "account": "X",
     "authorName": "X",
     "category": "imagevideo",
@@ -1380,7 +1392,7 @@
     "translatedFrom": true
   },
   {
-    "id": "627818641577481",
+    "id": "153835675824966",
     "account": "X",
     "authorName": "X",
     "category": "code",
@@ -1392,7 +1404,7 @@
     "translatedFrom": true
   },
   {
-    "id": "528950803220974",
+    "id": "166383238931735",
     "account": "X",
     "authorName": "X",
     "category": "code",
@@ -1404,7 +1416,7 @@
     "translatedFrom": true
   },
   {
-    "id": "746470534682537",
+    "id": "455344192944238",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -1416,7 +1428,7 @@
     "translatedFrom": true
   },
   {
-    "id": "223451318339284",
+    "id": "892216125717725",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "policy",
@@ -1428,7 +1440,7 @@
     "translatedFrom": true
   },
   {
-    "id": "290339509252579",
+    "id": "552027320208364",
     "account": "Reuters",
     "authorName": "Reuters",
     "category": "llm",
@@ -1440,7 +1452,7 @@
     "translatedFrom": true
   },
   {
-    "id": "563562521047331",
+    "id": "190085738429182",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "llm",
@@ -1452,7 +1464,7 @@
     "translatedFrom": true
   },
   {
-    "id": "2839721245595",
+    "id": "366910536002835",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "ethics",
@@ -1464,43 +1476,7 @@
     "translatedFrom": true
   },
   {
-    "id": "131059783566851",
-    "account": "X",
-    "authorName": "X",
-    "category": "llm",
-    "textOriginal": "I'm not losing anything. I've never been in competition with LLMs. My objective is AI for the real world, not just discrete symbol sequences like language, coding, and mathematics. The real world is messy and requires other approaches than LLMs. This has noth",
-    "textPersian": "I'm not losing anything. I've never been in competition with LLMs. My objective is AI for the real world, not just discrete symbol sequences like language, coding, and mathematics. The real world is messy and requires other approaches than LLMs. This has noth",
-    "timestamp": 1798388575000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyX2hDVTAxNkpreDQ5amV0clVvTEhPUHJjd1hnZjlVZjJVVVVNdmZ3dWc5cEY2aXdLWG5nT05kbmxiRUNPZUZPOGhBaG00TzVfQzdQUEthTXdFV3c?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "496975507274754",
-    "account": "X",
-    "authorName": "X",
-    "category": "llm",
-    "textOriginal": "Almost every notable advance of computer science is notable *because* it provides superhuman performance in *some* domains (starting with arithmetics). LLMs are no different. It's just that the number of domains where machines have superhuman abilities i",
-    "textPersian": "Almost every notable advance of توان محاسباتیr science is notable *because* it provides superhuman عملکرد in *some* domains (starting with arithmetics). LLMs are no different. It's just that the number of domains where machines have superhuman abilities i",
-    "timestamp": 1798387359000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoTGQ2VTJkTkdZRXpCRWlwZ2RScWQ0ZHBVNVJJRHAwZXQ4TzJNdGNZOGpHam85aFZocG5lMWFXQWpJRk83M1o1Q2d3cDZNak8ycVp0eXF6cFBfekk?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "895916788142966",
-    "account": "X",
-    "authorName": "X",
-    "category": "llm",
-    "textOriginal": "I was *never* in the stochastic parrot camp. I was always cheering for LLMs. There were awesome LLM projects at FAIR that I was very supportive of (for dialog systems, writing aids, mathematics, coding...). You can ask my now-former colleagues @Guillaume",
-    "textPersian": "I was *never* in the stochastic parrot camp. I was always cheering for LLMs. There were awesome LLM projects at FAIR that I was very supportive of (for dialog systems, writing aids, mathematics, coding...). You can ask my now-former colleagues @Guillaume",
-    "timestamp": 1798384779000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pelZhZjZsekR6b29aSlB1Y1JKZllLUTJNQUtxdm9aRUxzeENSVlc4NVVOY3pqbU1nZWFvbEt3WDBvNkNSRjYzelNFTzNFQWVlcHhkVWRWMEE4Q0E?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "810889281077552",
+    "id": "971326766423710",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -1512,7 +1488,7 @@
     "translatedFrom": true
   },
   {
-    "id": "268859302224259",
+    "id": "642179428244347",
     "account": "Google DeepMind",
     "authorName": "Google DeepMind",
     "category": "llm",
@@ -1524,19 +1500,7 @@
     "translatedFrom": true
   },
   {
-    "id": "830012049812036",
-    "account": "X",
-    "authorName": "X",
-    "category": "policy",
-    "textOriginal": "Proposed US bills would bring huge fines for downloading Chinese AI models. - Yann LeCun (@ylecun ). \"And now, there are bills proposed in the US Congress with huge fines if you download Chinese models that are essentially open, or if you distribute ope",
-    "textPersian": "صورت‌حساب‌های پیشنهادی ایالات متحده جریمه‌های هنگفتی برای دانلود مدل‌های هوش مصنوعی چینی به همراه خواهد داشت. - Yann LeCun (@ylecun). و اکنون، اگر مدل‌های چینی را که اساساً باز هستند دانلود کنید، یا اگر ope را توزیع کنید، لوایحی در کنگره ایالات متحده با جریمه‌های هنگفت پیشنهاد شده است.",
-    "timestamp": 1798335000000,
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRkFid3R5ZXFGQ04xR3VSMHRoY0UwNmJzMm9yakJ0WGpKUTFneVc2clpFcVNXRG9KZGp4YTliODNtejFlMGRhb21tTXpUMC1oNUU0UDhfNlh4T0RxRlhyR2JXcw?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "322220052754188",
+    "id": "660977914910345",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -1548,7 +1512,7 @@
     "translatedFrom": true
   },
   {
-    "id": "410639003907506",
+    "id": "600080412706890",
     "account": "TechCrunch",
     "authorName": "TechCrunch",
     "category": "news",
@@ -1560,67 +1524,19 @@
     "translatedFrom": true
   },
   {
-    "id": "807956861839143",
-    "account": "TechCrunch",
-    "authorName": "TechCrunch",
+    "id": "599066671060335",
+    "account": "X",
+    "authorName": "X",
     "category": "research",
-    "textOriginal": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "textPersian": "مطالعه نشان می‌دهد که چت ربات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب‌نشینی می‌کنند کنار می‌گذارند",
-    "timestamp": 1798309512000,
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "sourceName": "TechCrunch",
-    "translatedFrom": true
-  },
-  {
-    "id": "48938454590008",
-    "account": "X",
-    "authorName": "X",
-    "category": "llm",
-    "textOriginal": "You can build your own Claude Duet, GPT Dots or Muse in days, and make it more efficient for what you need. Here's the whole design of an autonomous agent. Enjoy! https://t.co/UuBDF2sqrD",
-    "textPersian": "You can build your own Claude Duet, GPT Dots or Muse in days, and make it more efficient for what you need. Here's the whole design of an خودگردان agent. Enjoy! https://t.co/UuBDF2sqrD",
-    "timestamp": 1798305844000,
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNMlM3dUE0eDN2b0VRcWc5NXZvVWFUZ2x3dGh3MXZWYzdjcDVNQVN6eUduckRwZ2VJVEVvaDlHY2xoV3FTVWtBSElYZ0dFUTZBSzVRb3dOREIyZUNTZ1Vj?oc=5",
-    "sourceName": "Simon Willison (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "940639738881302",
-    "account": "X",
-    "authorName": "X",
-    "category": "news",
-    "textOriginal": "Not sure why I would spend any time responding to this ridiculous post, but its Saturday and I have a weekend hobby using X trolls for teaching moments. So here we go. You're probably too stupid to understand, but others will find it useful. The statements I ha",
-    "textPersian": "Not sure why I would spend any time responding to this ridiculous post, but its Saturday and I have a weekend hobby using X trolls for teaching moments. So here we go. You're probably too stupid to understand, but others will find it useful. The statements I ha",
-    "timestamp": 1798303725000,
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWNFVHOVViUEJiT2pBRGRFemdnWHFWMGRwMFR4dUMtYkdwdlpUNnRkT1hZSW5tSDNLa0pMdnZDM0JJWTQ0OWgyTmg3TmZEcDVRZTl0SUJRMm13OWM?oc=5",
-    "sourceName": "Yann LeCun (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "835011246679015",
-    "account": "X",
-    "authorName": "X",
-    "category": "news",
-    "textOriginal": "I hate the unthinking assumption that the humanities and social sciences are doomed due to AI. Like many other fields (journalism comes to mind), they were already in trouble before AI came around! And yet there are many ways in which AI could make the hu",
-    "textPersian": "I hate the unthinking assumption that the humanities and social sciences are doomed due to AI. Like many other fields (journalism comes to mind), they were already in trouble before AI came around! And yet there are many ways in which AI could make the hu",
-    "timestamp": 1798298199000,
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ETDNkcGgyZXc4Ykp6UlV2MGNRYzdvSllPUERhalJLUzVVVEVVLWdXV2RQWnNObHFsaTNrSWMteGVwVll2V2lCNmVTeTB1OXY5YlZWQm0tRE5tdVpoVkE?oc=5",
+    "textOriginal": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human reviewers want to read The Frankenpaper where AI tries to address every possible concern is one such mismat",
+    "textPersian": "افکار جاش گانز اقتصاددان در مورد نوشتن بسیاری از مقالات با استفاده از هوش مصنوعی، از جمله ناسازگاری بین نحوه نوشتن نتایج توسط هوش مصنوعی و آنچه بازبینان انسانی می‌خواهند بخوانند، یکی از این موارد ناسازگاری است.",
+    "timestamp": 1798264662000,
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNSUNTeGdHYjVwNWVLS25rUkl6SzNMMGFDbkN2ckhrYVkxcUpKWEdxZzRadW5MXzMyakY1czVjNWlHblNkN015anZzZXYtYXJwejlUTUxIb0lDZTI0dmc?oc=5",
     "sourceName": "Ethan Mollick (X)",
     "translatedFrom": true
   },
   {
-    "id": "347754751440541",
-    "account": "TechCrunch",
-    "authorName": "TechCrunch",
-    "category": "research",
-    "textOriginal": "2026 was the year AI pace-quitting became a thing",
-    "textPersian": "سال 2026 سالی بود که کنار گذاشتن سرعت هوش مصنوعی به یک موضوع تبدیل شد",
-    "timestamp": 1798241129000,
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "sourceName": "TechCrunch",
-    "translatedFrom": true
-  },
-  {
-    "id": "435778505295072",
+    "id": "228615351111759",
     "account": "X",
     "authorName": "X",
     "category": "research",
@@ -1632,7 +1548,7 @@
     "translatedFrom": true
   },
   {
-    "id": "605083528375164",
+    "id": "394771335792169",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -1644,7 +1560,7 @@
     "translatedFrom": true
   },
   {
-    "id": "736493922894225",
+    "id": "809723247173694",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -1656,7 +1572,7 @@
     "translatedFrom": true
   },
   {
-    "id": "375808805424506",
+    "id": "314063890622172",
     "account": "Amazon Web Services",
     "authorName": "Amazon Web Services",
     "category": "tools",
@@ -1668,7 +1584,7 @@
     "translatedFrom": true
   },
   {
-    "id": "671409376683255",
+    "id": "968856205026417",
     "account": "Mayer Brown",
     "authorName": "Mayer Brown",
     "category": "imagevideo",
@@ -1680,7 +1596,7 @@
     "translatedFrom": true
   },
   {
-    "id": "596420814167340",
+    "id": "944162878251986",
     "account": "The Verge",
     "authorName": "The Verge",
     "category": "ethics",
@@ -1692,7 +1608,19 @@
     "translatedFrom": true
   },
   {
-    "id": "304020523887205",
+    "id": "801545625063310",
+    "account": "OpenAI",
+    "authorName": "OpenAI",
+    "category": "news",
+    "textOriginal": "A Sonnet for Another Machine",
+    "textPersian": "A Sonnet for Another Machine",
+    "timestamp": 1798012800000,
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "155458555598955",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "imagevideo",
@@ -1704,7 +1632,7 @@
     "translatedFrom": true
   },
   {
-    "id": "552971626576823",
+    "id": "690373512492365",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "tools",
@@ -1716,7 +1644,7 @@
     "translatedFrom": true
   },
   {
-    "id": "675300870692189",
+    "id": "938233195459859",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1728,7 +1656,7 @@
     "translatedFrom": true
   },
   {
-    "id": "464804074474378",
+    "id": "704417548079587",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "ethics",
@@ -1740,19 +1668,19 @@
     "translatedFrom": true
   },
   {
-    "id": "193336504247484",
+    "id": "307415096128039",
     "account": "X",
     "authorName": "X",
-    "category": "code",
-    "textOriginal": "This series of hard science fiction space combat films, entirely generated in code by Claude Opus 5.6 with guidance from me, came out quite well. First, I let Opus 5.6 come up with the script for the main video, which was quite good but has definite Claudisms (",
-    "textPersian": "این سری از فیلم‌های سخت علمی تخیلی جنگی فضایی، که کاملاً به صورت کد توسط Claude Opus 5.6 با راهنمایی من ساخته شده‌اند، بسیار خوب ظاهر شدند. ابتدا به Opus 5.6 اجازه دادم تا فیلمنامه ویدیوی اصلی را ارائه کند، که بسیار خوب بود اما کلاودیسم های مشخصی دارد (",
+    "category": "imagevideo",
+    "textOriginal": "@DanielZambrini Love it! I was also surprised how far you can get with fully procedural assets - images, audio, rendering, physics, animations, it can all be made out of code.",
+    "textPersian": "@DanielZambrini آن را دوست دارم! من همچنین تعجب کردم که چقدر می‌توانید با دارایی‌های کاملا رویه‌ای - تصاویر، صدا، رندر، فیزیک، انیمیشن‌ها، همه آن‌ها بدون کد ساخته شوند.",
     "timestamp": 1797926400000,
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EQnMxZVd5eldzemRCU19lV2wwXzAyTXlNQTRhV3Z5R3d3Q3IyZmJGNklQLVdSM0NVUlcxNFhQUVo3MzdWQ0JnTG5JQ1JvX0NpYWMtbWxpTEhKN0pVTmc?oc=5",
-    "sourceName": "Ethan Mollick (X)",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oalB3azdtQnQwdXcydnE3Ym8yVW9vYXYtdHBsdUhfczM2TF9sV2VZQVV2cnRKUHdGWlFEaXg5T2s0Q21rbU42dEQ2WDI4OWMwal9FbUp1ZmsxQUljYnc?oc=5",
+    "sourceName": "Andrej Karpathy (X)",
     "translatedFrom": true
   },
   {
-    "id": "342662758742523",
+    "id": "915913359978386",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "news",
@@ -1764,7 +1692,7 @@
     "translatedFrom": true
   },
   {
-    "id": "287526961758290",
+    "id": "822674285677397",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "news",
@@ -1776,7 +1704,7 @@
     "translatedFrom": true
   },
   {
-    "id": "658246176424642",
+    "id": "412579124822673",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "llm",
@@ -1788,7 +1716,7 @@
     "translatedFrom": true
   },
   {
-    "id": "105055707584899",
+    "id": "609512133042327",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "tutorial",
@@ -1800,7 +1728,7 @@
     "translatedFrom": true
   },
   {
-    "id": "93796460737929",
+    "id": "179322148424441",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "research",
@@ -1812,7 +1740,7 @@
     "translatedFrom": true
   },
   {
-    "id": "105493200766165",
+    "id": "141136635130177",
     "account": "CBS News",
     "authorName": "CBS News",
     "category": "llm",
@@ -1824,7 +1752,7 @@
     "translatedFrom": true
   },
   {
-    "id": "993470996395025",
+    "id": "300103874730152",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1836,7 +1764,7 @@
     "translatedFrom": true
   },
   {
-    "id": "939399675142571",
+    "id": "92459933485985",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1848,7 +1776,7 @@
     "translatedFrom": true
   },
   {
-    "id": "259820640383024",
+    "id": "187753154491932",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1860,7 +1788,7 @@
     "translatedFrom": true
   },
   {
-    "id": "337697866474649",
+    "id": "332599676207764",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1872,7 +1800,7 @@
     "translatedFrom": true
   },
   {
-    "id": "260815660161150",
+    "id": "568508012780307",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -1884,7 +1812,7 @@
     "translatedFrom": true
   },
   {
-    "id": "340740050981395",
+    "id": "553756911615029",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "research",
@@ -1896,7 +1824,7 @@
     "translatedFrom": true
   },
   {
-    "id": "924546689626411",
+    "id": "981208301820236",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "research",
@@ -1908,7 +1836,7 @@
     "translatedFrom": true
   },
   {
-    "id": "881337672422245",
+    "id": "829027145262701",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1920,7 +1848,7 @@
     "translatedFrom": true
   },
   {
-    "id": "229709866139395",
+    "id": "695039228496664",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1932,7 +1860,7 @@
     "translatedFrom": true
   },
   {
-    "id": "427641219153722",
+    "id": "35424425086524",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "llm",
@@ -1944,7 +1872,7 @@
     "translatedFrom": true
   },
   {
-    "id": "983766862511339",
+    "id": "101515112574818",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "llm",
@@ -1956,7 +1884,7 @@
     "translatedFrom": true
   },
   {
-    "id": "500987199917714",
+    "id": "221119571958549",
     "account": "OpenAI",
     "authorName": "OpenAI",
     "category": "business",
@@ -1968,7 +1896,7 @@
     "translatedFrom": true
   },
   {
-    "id": "409777853562717",
+    "id": "31493319727937",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "llm",
@@ -1980,7 +1908,7 @@
     "translatedFrom": true
   },
   {
-    "id": "859168855675740",
+    "id": "642660363895191",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "llm",
@@ -1992,7 +1920,7 @@
     "translatedFrom": true
   },
   {
-    "id": "227546406536204",
+    "id": "834043263811617",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "news",
@@ -2004,7 +1932,7 @@
     "translatedFrom": true
   },
   {
-    "id": "614523636855739",
+    "id": "786133777058660",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "tools",
@@ -2016,7 +1944,7 @@
     "translatedFrom": true
   },
   {
-    "id": "731351018438367",
+    "id": "629849863876509",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "imagevideo",
@@ -2028,7 +1956,7 @@
     "translatedFrom": true
   },
   {
-    "id": "23114074415286",
+    "id": "3842172323242",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "tools",
@@ -2040,7 +1968,7 @@
     "translatedFrom": true
   },
   {
-    "id": "345574682190683",
+    "id": "201208414366708",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "tutorial",
@@ -2052,7 +1980,7 @@
     "translatedFrom": true
   },
   {
-    "id": "618262851062384",
+    "id": "752479145960771",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "llm",
@@ -2064,7 +1992,7 @@
     "translatedFrom": true
   },
   {
-    "id": "499383708392033",
+    "id": "444193488104969",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "news",
@@ -2076,7 +2004,7 @@
     "translatedFrom": true
   },
   {
-    "id": "36558322619431",
+    "id": "740410034097739",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "llm",
@@ -2088,7 +2016,7 @@
     "translatedFrom": true
   },
   {
-    "id": "510784012315927",
+    "id": "702641158096139",
     "account": "Google AI",
     "authorName": "Google AI",
     "category": "news",
@@ -2100,7 +2028,7 @@
     "translatedFrom": true
   },
   {
-    "id": "762900633095278",
+    "id": "997498132874678",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "tutorial",
@@ -2112,7 +2040,7 @@
     "translatedFrom": true
   },
   {
-    "id": "761097050762821",
+    "id": "454963621500278",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "llm",
@@ -2124,7 +2052,7 @@
     "translatedFrom": true
   },
   {
-    "id": "760915644041616",
+    "id": "868466720427022",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "imagevideo",
@@ -2136,7 +2064,7 @@
     "translatedFrom": true
   },
   {
-    "id": "508011017913995",
+    "id": "914505974651201",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "llm",
@@ -2148,7 +2076,7 @@
     "translatedFrom": true
   },
   {
-    "id": "913753268677525",
+    "id": "330330953964727",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -2160,7 +2088,7 @@
     "translatedFrom": true
   },
   {
-    "id": "487418377472226",
+    "id": "397929668472029",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -2172,7 +2100,19 @@
     "translatedFrom": true
   },
   {
-    "id": "625655687422463",
+    "id": "110158374386439",
+    "account": "infoq.com",
+    "authorName": "infoq.com",
+    "category": "code",
+    "textOriginal": "Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+    "textPersian": "معماری به عنوان کد برای عصر هوش مصنوعی: درس هایی از FINOS CALM",
+    "timestamp": 1796976000000,
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdGdJNThLejRDQ2RpVzktelhGbnYyZjVDT2VSNHRtRVlCSUVzWTA2Zk5YWnlRUlQzVndoaWNaajlzYTB5RDhnTTB0Wk9FQ0czbkxhRHh2ZkpXb0ZxWDFWbFN3XzlSREdiV0tfM1dsTzQ?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "99761160801270",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -2184,7 +2124,7 @@
     "translatedFrom": true
   },
   {
-    "id": "138080425441006",
+    "id": "927193059927745",
     "account": "Hugging Face",
     "authorName": "Hugging Face",
     "category": "imagevideo",
@@ -2196,19 +2136,7 @@
     "translatedFrom": true
   },
   {
-    "id": "351763621441874",
-    "account": "Hugging Face",
-    "authorName": "Hugging Face",
-    "category": "news",
-    "textOriginal": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "textPersian": "کپی پخش جریانی در مقیاس پتابایت از آمازون اس 3 به سطل های صورت در آغوش گرفتن",
-    "timestamp": 1796947200000,
-    "url": "https://huggingface.co/blog/hf-s3ream",
-    "sourceName": "Hugging Face",
-    "translatedFrom": true
-  },
-  {
-    "id": "703068931673097",
+    "id": "990921162101813",
     "account": "Consumer Financial Services Law Monitor",
     "authorName": "Consumer Financial Services Law Monitor",
     "category": "tools",
@@ -2220,7 +2148,7 @@
     "translatedFrom": true
   },
   {
-    "id": "519345205441022",
+    "id": "441126026652149",
     "account": "X",
     "authorName": "X",
     "category": "imagevideo",
@@ -2232,7 +2160,7 @@
     "translatedFrom": true
   },
   {
-    "id": "106067713966946",
+    "id": "431218414168405",
     "account": "Bank Policy Institute",
     "authorName": "Bank Policy Institute",
     "category": "policy",
@@ -2244,7 +2172,7 @@
     "translatedFrom": true
   },
   {
-    "id": "239450279530074",
+    "id": "522445568801507",
     "account": "X",
     "authorName": "X",
     "category": "tools",
@@ -2256,7 +2184,7 @@
     "translatedFrom": true
   },
   {
-    "id": "747076530343872",
+    "id": "351942880713127",
     "account": "X",
     "authorName": "X",
     "category": "tools",
@@ -2268,7 +2196,19 @@
     "translatedFrom": true
   },
   {
-    "id": "816014383382964",
+    "id": "774094327217681",
+    "account": "X",
+    "authorName": "X",
+    "category": "tools",
+    "textOriginal": "Today's Datasette Advent calendar entry covers Datasette Agent! This AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts https://t.co/nmmKzS32rn",
+    "textPersian": "ورودی تقویم امروز Datasette Advent Agent Datasette را پوشش می دهد! این افزونه دستیار هوش مصنوعی برای Datasette به شما امکان تجزیه و تحلیل و داده های خود را در SQLite می دهد و با سایر افزونه ها برای پشتیبانی از مواردی مانند تولید (و حاشیه نویسی) نمودارها ادغام می شود https://t.co/nmmKzS32rn",
+    "timestamp": 1796544000000,
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKWmE3TUk5OUQyeUNaalZvV2tqQnZNSzlxWkFlVkZnYTAySGRFQ3dUNGQ5TnlzdEVlNVVURUM2MlpWZEJ5ZW85LXdlV25PcUpXWFlXRXlkZC03Sjg?oc=5",
+    "sourceName": "Simon Willison (X)",
+    "translatedFrom": true
+  },
+  {
+    "id": "608309528152743",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -2280,7 +2220,7 @@
     "translatedFrom": true
   },
   {
-    "id": "812137947762537",
+    "id": "583161422428981",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -2292,7 +2232,7 @@
     "translatedFrom": true
   },
   {
-    "id": "854390274969759",
+    "id": "15337644201625",
     "account": "Amazon Web Services",
     "authorName": "Amazon Web Services",
     "category": "tools",
@@ -2304,7 +2244,19 @@
     "translatedFrom": true
   },
   {
-    "id": "190888795481950",
+    "id": "710044344881051",
+    "account": "National Institute of Standards and Technology (.gov)",
+    "authorName": "National Institute of Standards and Technology (.gov)",
+    "category": "news",
+    "textOriginal": "Super intelligence",
+    "textPersian": "هوش فوق العاده",
+    "timestamp": 1790795566000,
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQnN0U1VjRWY5TUFWRElmZzJMZFl5VjM2UGlmanFnSnp4bzF6dnNXZnNYYkpsSk1HeWZqMk5nY2ZzRVhWdVF4LU4wWkJXUXd0?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "622576202541068",
     "account": "The Regulatory Review",
     "authorName": "The Regulatory Review",
     "category": "imagevideo",
@@ -2316,7 +2268,7 @@
     "translatedFrom": true
   },
   {
-    "id": "322386286073365",
+    "id": "974345179937640",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -2328,19 +2280,7 @@
     "translatedFrom": true
   },
   {
-    "id": "977881976653054",
-    "account": "X",
-    "authorName": "X",
-    "category": "llm",
-    "textOriginal": "Yes, open-source / open-weight models are important for a healthy AI ecosystem. That's how we can verify things, check claims, and keep up outside the closed labs. Plus, it gives us the freedom to run AI on our own hardware if we are not ready to share perso",
-    "textPersian": "Yes, متن‌باز / open-weight مدل‌ها are important for a healthy AI ecosystem. That's how we can verify things, check claims, and keep up outside the closed labs. Plus, it gives us the رایگانdom to run AI on our own hardware if we are not ready to share perso",
-    "timestamp": 1785049200000,
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qem1qVGxZRnRNN2lzRzA3ckFRckVqQkRTSHpOanBMLUdrenUyZ093UUhzWmx5R0w3Zmswem43YlF3MERuWW9rZU5MZmdzZzZYNW03RmpTQmRGdw?oc=5",
-    "sourceName": "Sebastian Raschka (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "145197605762799",
+    "id": "221093677149760",
     "account": "X",
     "authorName": "X",
     "category": "news",
@@ -2352,7 +2292,31 @@
     "translatedFrom": true
   },
   {
-    "id": "279246269436981",
+    "id": "276969341606278",
+    "account": "Stanford Medicine",
+    "authorName": "Stanford Medicine",
+    "category": "research",
+    "textOriginal": "Agentic AI in biomedical research: What is it and can it expedite science?",
+    "textPersian": "هوش مصنوعی عامل در تحقیقات زیست پزشکی: چیست و آیا می تواند علم را تسریع کند؟",
+    "timestamp": 1784617200000,
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGtmcFlsRktpWkpKOGdtbF9BZDR3bXRPWlB4MVVJNEFBWkNIaHFlZ0N5OXlEcmZIYUNzYmJuaFdrMkdBZTh4NUREY0FmTEk5SFA2aEFjekxvWmRlLVpPZXN2MW0zdFVyMXNRal9Na3pJQWIzaVZESzBYeE1mVTJtbGpZRW1rbWY4SkxPQUdR?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "589060283315367",
+    "account": "National Security Agency (NSA) (.gov)",
+    "authorName": "National Security Agency (NSA) (.gov)",
+    "category": "news",
+    "textOriginal": "NSA joins the ASD’s ACSC and Others to Release Guidance on Agentic Artificial Intelligence Systems",
+    "textPersian": "NSA به ACSC ASD و سایرین می‌پیوندد تا دستورالعمل‌های مربوط به سیستم‌های هوش مصنوعی عاملی را منتشر کند.",
+    "timestamp": 1777532400000,
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcldwWGFiTlYzQ1hPSVQzUnhDS2RjNW82N2Uzc2Z6LVM3d1F6d2VfRjJ1OEVxSGlkWTY2dlFjd2VHNGtPX2szNmdWRjBUbWtBUlZnLTc1T0twOXdkMFBXUjJqQU1hV0puTWtNVXlDeFFUNWk5RXBxcnk4eW1nSVo4ZlNBZUprLUFnS1k3ampJNzFjR3JJXy1ZUmgxeTYtdDZ1bVY5eEp1bllCbWxoTkhNTFE1a1NoMXVLZk1Icmt0VmdieWhDRU5VVE1YbVBOdGdhcHJxZS1hZFRBbEQ2UUFNSVVqeWVaTWdTM0ZMN1VNcXI0MTdpQ3lNUnRWNW5wNzZiLVE?oc=5",
+    "sourceName": "Google News",
+    "translatedFrom": true
+  },
+  {
+    "id": "634470623983592",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -2364,19 +2328,7 @@
     "translatedFrom": true
   },
   {
-    "id": "68432287663842",
-    "account": "X",
-    "authorName": "X",
-    "category": "code",
-    "textOriginal": "I'm being accused of overhyping the [site everyone heard too much about today already]. People's reactions varied very widely, from \"how is this interesting at all\" all the way to \"it's so over\". To add a few words beyond just memes in jest - obviously when you ta",
-    "textPersian": "من متهم به انتشار بیش از حد [سایتی که امروز همه درباره آن زیاد شنیده اند] هستم. عکس‌العمل‌های مردم بسیار متفاوت بود، از \"این اصلاً چقدر جالب است\" تا \"خیلی تمام شد\". برای اضافه کردن چند کلمه فراتر از الگوهای رفتاری به شوخی - بدیهی است که شما تا",
-    "timestamp": 1769846400000,
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1QTdQcGlQV1hHNHBZWHlaaGV0TGJDb21DbjRyeE5jaVRnZnZnRmRfNnQwNGlfdV82VV80YzNDZ1ZYRTNhMnU5alF0NmwwY2QzMUlpOGRrYW1PZjZnMVE?oc=5",
-    "sourceName": "Andrej Karpathy (X)",
-    "translatedFrom": true
-  },
-  {
-    "id": "635854415957432",
+    "id": "15072900552953",
     "account": "X",
     "authorName": "X",
     "category": "code",
@@ -2388,7 +2340,7 @@
     "translatedFrom": true
   },
   {
-    "id": "903906226727254",
+    "id": "847194437101688",
     "account": "X",
     "authorName": "X",
     "category": "llm",
@@ -2397,6 +2349,54 @@
     "timestamp": 1767772800000,
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rMFc3cnBRS2dJd3pLMzlnNWNJV2lod2R0Z0h1c2NIc3ZVU3RBNWtmU291a3dON1phbnFYclpEMEtBX0oxSlZsd3N0bmF4TjRMYlZEUEhwSDBRaWFScVE?oc=5",
     "sourceName": "Andrej Karpathy (X)",
+    "translatedFrom": true
+  },
+  {
+    "id": "364503548576109",
+    "account": "X",
+    "authorName": "X",
+    "category": "news",
+    "textOriginal": "Anmol Tukrel (@anmoltukrel)",
+    "textPersian": "آنمول توکرل (@anmoltukrel)",
+    "timestamp": 1745283540000,
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5FXzVaaXNaLUE5WjBFMGVFYnVNd3V0ZXpadjQ4YXFKZkdIODBFZW85Rm5UNG9KRHBPbm5CandB?oc=5",
+    "sourceName": "Andrej Karpathy (X)",
+    "translatedFrom": true
+  },
+  {
+    "id": "104276508623685",
+    "account": "X",
+    "authorName": "X",
+    "category": "code",
+    "textOriginal": "From audience poll the topic AI developers are most excited about is Agents!",
+    "textPersian": "از نظرسنجی مخاطبان، موضوعی که توسعه‌دهندگان هوش مصنوعی بیش از همه در مورد آن هیجان‌زده هستند، عوامل است!",
+    "timestamp": 1741935600000,
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhb3hMYjhNRVhVN24zVlZDbERTSElObzdYUGNZUlZOOWk4V0pnNHBBTmN3dmNxRGxrOEE5UE9oT1JPU0JDM2RNbGxzZmNZWDU3d0FudEJyS2JWZUwwbTdLb2VBcm8xNV84Umc?oc=5",
+    "sourceName": "Andrew Ng (X)",
+    "translatedFrom": true
+  },
+  {
+    "id": "723511665187088",
+    "account": "X",
+    "authorName": "X",
+    "category": "llm",
+    "textOriginal": "Last ~hour I built a custom LLM reader app so while I read Wealth of Nations I can ask questions about any paragraph. When you click a paragraph and \"Ask\" it calls an LLM, builds context window of what this is, copy pastes the full chapter, the paragraph, and",
+    "textPersian": "در ساعت گذشته یک برنامه LLM reader سفارشی ساختم، بنابراین در حین خواندن Wealth of Nations می‌توانم درباره هر پاراگراف سؤال بپرسم. وقتی روی یک پاراگراف کلیک می‌کنید و «پرسش» می‌کنید، یک LLM فراخوانی می‌کند، پنجره زمینه‌ای را ایجاد می‌کند، فصل کامل، پاراگراف را کپی پیست می‌کند و",
+    "timestamp": 1738483200000,
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5ZVRQUVpmcnQwUHU2RTZvd1BUalFnMW5wRmx0eWJIQjBLY3pGOG9UQXBiblhGaXpaZ1E3UWVNejVlQjNWa2RFZzhuVUp2T25YOHVQUFktSkllZHlhYlE?oc=5",
+    "sourceName": "Andrej Karpathy (X)",
+    "translatedFrom": true
+  },
+  {
+    "id": "140081838535332",
+    "account": "X",
+    "authorName": "X",
+    "category": "news",
+    "textOriginal": "Sara Hooker (@sarahookr)",
+    "textPersian": "سارا هوکر (@sarahookr)",
+    "timestamp": 1719265639000,
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqMGJ4LUowNjloLWJvR2kwRGt4NmYtMHVWcDMxVXVLRjE3WE80XzRwREtXdWpFbW5sa2lZ?oc=5",
+    "sourceName": "Andrew Ng (X)",
     "translatedFrom": true
   }
 ]
